@@ -481,43 +481,43 @@
     "weekKey": "2026-11-24"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "season": 2026,
     "simulations": 10000,
     "owners": [
       {
         "owner": "Guy",
-        "expectedPoints": 144.51,
+        "expectedPoints": 145.08,
         "finishOdds": {
-          "1": 0.749,
-          "2": 0.228,
-          "3": 0.023,
+          "1": 0.766,
+          "2": 0.212,
+          "3": 0.022,
           "4": 0
         }
       },
       {
         "owner": "Gin",
-        "expectedPoints": 122.69,
+        "expectedPoints": 122.21,
         "finishOdds": {
-          "1": 0.222,
-          "2": 0.58,
-          "3": 0.199,
+          "1": 0.207,
+          "2": 0.592,
+          "3": 0.202,
           "4": 0
         }
       },
       {
         "owner": "Man",
-        "expectedPoints": 102.35,
+        "expectedPoints": 102.15,
         "finishOdds": {
-          "1": 0.03,
-          "2": 0.202,
-          "3": 0.768,
+          "1": 0.028,
+          "2": 0.203,
+          "3": 0.769,
           "4": 0
         }
       },
       {
         "owner": "Unpicked",
-        "expectedPoints": 6.45,
+        "expectedPoints": 6.56,
         "finishOdds": {
           "1": 0,
           "2": 0,
