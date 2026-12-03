@@ -97040,7 +97040,7 @@
     "weekKey": "2026-11-24"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "season": 2026,
     "games": [
       {
@@ -102273,10 +102273,10 @@
         "actualMargin": null,
         "awayFpi": -4.745,
         "homeFpi": -9.14,
-        "predictedMargin": -3.4,
+        "predictedMargin": -2.8,
         "predictionError": null,
-        "homeWinProbability": 0.366,
-        "awayWinProbability": 0.631,
+        "homeWinProbability": 0.387,
+        "awayWinProbability": 0.61,
         "predictionSource": "espn"
       },
       {
