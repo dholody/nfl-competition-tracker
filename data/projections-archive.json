@@ -4904,5 +4904,332 @@
       }
     ],
     "weekKey": "2026-12-01"
+  },
+  {
+    "date": "2026-12-08",
+    "season": 2026,
+    "teams": [
+      {
+        "teamId": "22",
+        "team": "ARI",
+        "projectedWins": 5.198,
+        "projectedLosses": 11.791,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "1",
+        "team": "ATL",
+        "projectedWins": 4.729,
+        "projectedLosses": 12.255,
+        "playoffOdds": 0.6,
+        "divisionOdds": 0.6,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "33",
+        "team": "BAL",
+        "projectedWins": 5.901,
+        "projectedLosses": 11.087,
+        "playoffOdds": 0.1,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "2",
+        "team": "BUF",
+        "projectedWins": 13.49,
+        "projectedLosses": 3.498,
+        "playoffOdds": 100,
+        "divisionOdds": 99.7,
+        "conferenceOdds": 57.9,
+        "superBowlOdds": 14.899999999999999
+      },
+      {
+        "teamId": "29",
+        "team": "CAR",
+        "projectedWins": 8.496,
+        "projectedLosses": 8.49,
+        "playoffOdds": 81.5,
+        "divisionOdds": 81.5,
+        "conferenceOdds": 9.3,
+        "superBowlOdds": 0.7000000000000001
+      },
+      {
+        "teamId": "3",
+        "team": "CHI",
+        "projectedWins": 13.064,
+        "projectedLosses": 3.921,
+        "playoffOdds": 98.9,
+        "divisionOdds": 49.8,
+        "conferenceOdds": 37.2,
+        "superBowlOdds": 7.1
+      },
+      {
+        "teamId": "4",
+        "team": "CIN",
+        "projectedWins": 11.41,
+        "projectedLosses": 5.578,
+        "playoffOdds": 96.89999999999999,
+        "divisionOdds": 52.5,
+        "conferenceOdds": 23.599999999999998,
+        "superBowlOdds": 3.8
+      },
+      {
+        "teamId": "5",
+        "team": "CLE",
+        "projectedWins": 8.814,
+        "projectedLosses": 8.17,
+        "playoffOdds": 30.8,
+        "divisionOdds": 3.1,
+        "conferenceOdds": 0.6,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "6",
+        "team": "DAL",
+        "projectedWins": 6.959,
+        "projectedLosses": 10.026,
+        "playoffOdds": 2.4,
+        "divisionOdds": 2.3,
+        "conferenceOdds": 0.4,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "7",
+        "team": "DEN",
+        "projectedWins": 12.319,
+        "projectedLosses": 4.668,
+        "playoffOdds": 99.5,
+        "divisionOdds": 47.099999999999994,
+        "conferenceOdds": 27.200000000000003,
+        "superBowlOdds": 4.3
+      },
+      {
+        "teamId": "8",
+        "team": "DET",
+        "projectedWins": 12.052,
+        "projectedLosses": 4.932,
+        "playoffOdds": 93.5,
+        "divisionOdds": 21.6,
+        "conferenceOdds": 25.6,
+        "superBowlOdds": 4.2
+      },
+      {
+        "teamId": "9",
+        "team": "GB",
+        "projectedWins": 9.605,
+        "projectedLosses": 7.377,
+        "playoffOdds": 24.099999999999998,
+        "divisionOdds": 0.2,
+        "conferenceOdds": 2.8000000000000003,
+        "superBowlOdds": 0.4
+      },
+      {
+        "teamId": "34",
+        "team": "HOU",
+        "projectedWins": 8.124,
+        "projectedLosses": 8.858,
+        "playoffOdds": 10.9,
+        "divisionOdds": 4.7,
+        "conferenceOdds": 1.7999999999999998,
+        "superBowlOdds": 0.3
+      },
+      {
+        "teamId": "11",
+        "team": "IND",
+        "projectedWins": 5.098,
+        "projectedLosses": 11.884,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "30",
+        "team": "JAX",
+        "projectedWins": 11.34,
+        "projectedLosses": 5.644,
+        "playoffOdds": 98.6,
+        "divisionOdds": 95.39999999999999,
+        "conferenceOdds": 34.1,
+        "superBowlOdds": 7.9
+      },
+      {
+        "teamId": "12",
+        "team": "KC",
+        "projectedWins": 12.597,
+        "projectedLosses": 4.391,
+        "playoffOdds": 99.9,
+        "divisionOdds": 52.900000000000006,
+        "conferenceOdds": 44,
+        "superBowlOdds": 13.100000000000001
+      },
+      {
+        "teamId": "13",
+        "team": "LV",
+        "projectedWins": 6.608,
+        "projectedLosses": 10.377,
+        "playoffOdds": 0.7000000000000001,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "24",
+        "team": "LAC",
+        "projectedWins": 2.873,
+        "projectedLosses": 14.116,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "14",
+        "team": "LAR",
+        "projectedWins": 9.756,
+        "projectedLosses": 7.226,
+        "playoffOdds": 39.6,
+        "divisionOdds": 0,
+        "conferenceOdds": 10.2,
+        "superBowlOdds": 3.1
+      },
+      {
+        "teamId": "15",
+        "team": "MIA",
+        "projectedWins": 1.887,
+        "projectedLosses": 15.105,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "16",
+        "team": "MIN",
+        "projectedWins": 12.125,
+        "projectedLosses": 4.859,
+        "playoffOdds": 98,
+        "divisionOdds": 28.4,
+        "conferenceOdds": 23.1,
+        "superBowlOdds": 3.4000000000000004
+      },
+      {
+        "teamId": "17",
+        "team": "NE",
+        "projectedWins": 9.127,
+        "projectedLosses": 7.86,
+        "playoffOdds": 66.8,
+        "divisionOdds": 0.3,
+        "conferenceOdds": 5.8999999999999995,
+        "superBowlOdds": 0.5
+      },
+      {
+        "teamId": "18",
+        "team": "NO",
+        "projectedWins": 4.978,
+        "projectedLosses": 12.008,
+        "playoffOdds": 0.5,
+        "divisionOdds": 0.5,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "19",
+        "team": "NYG",
+        "projectedWins": 9.161,
+        "projectedLosses": 6.826,
+        "playoffOdds": 86.5,
+        "divisionOdds": 86.4,
+        "conferenceOdds": 8.200000000000001,
+        "superBowlOdds": 0.4
+      },
+      {
+        "teamId": "20",
+        "team": "NYJ",
+        "projectedWins": 5.761,
+        "projectedLosses": 11.227,
+        "playoffOdds": 0.1,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "21",
+        "team": "PHI",
+        "projectedWins": 5.355,
+        "projectedLosses": 11.635,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "23",
+        "team": "PIT",
+        "projectedWins": 11.1,
+        "projectedLosses": 5.887,
+        "playoffOdds": 95.6,
+        "divisionOdds": 44.5,
+        "conferenceOdds": 5,
+        "superBowlOdds": 0.2
+      },
+      {
+        "teamId": "25",
+        "team": "SF",
+        "projectedWins": 14.94,
+        "projectedLosses": 2.049,
+        "playoffOdds": 100,
+        "divisionOdds": 100,
+        "conferenceOdds": 71,
+        "superBowlOdds": 33.2
+      },
+      {
+        "teamId": "26",
+        "team": "SEA",
+        "projectedWins": 10.136,
+        "projectedLosses": 6.848,
+        "playoffOdds": 45.5,
+        "divisionOdds": 0,
+        "conferenceOdds": 8.4,
+        "superBowlOdds": 2.3
+      },
+      {
+        "teamId": "27",
+        "team": "TB",
+        "projectedWins": 7.2,
+        "projectedLosses": 9.786,
+        "playoffOdds": 17.5,
+        "divisionOdds": 17.4,
+        "conferenceOdds": 2.9000000000000004,
+        "superBowlOdds": 0.4
+      },
+      {
+        "teamId": "10",
+        "team": "TEN",
+        "projectedWins": 3.576,
+        "projectedLosses": 13.409,
+        "playoffOdds": 0,
+        "divisionOdds": 0,
+        "conferenceOdds": 0,
+        "superBowlOdds": 0
+      },
+      {
+        "teamId": "28",
+        "team": "WSH",
+        "projectedWins": 6.996,
+        "projectedLosses": 8.99,
+        "playoffOdds": 11.4,
+        "divisionOdds": 11.3,
+        "conferenceOdds": 1.0999999999999999,
+        "superBowlOdds": 0
+      }
+    ],
+    "weekKey": "2026-12-08"
   }
 ]
