@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-08",
   "season": 2026,
   "simulations": 10000,
   "pointsSchema": {
@@ -14,54 +14,88 @@
   "owners": [
     {
       "owner": "Guy",
-      "expectedPoints": 145.08
+      "expectedPoints": 142.42
     },
     {
       "owner": "Gin",
-      "expectedPoints": 122.21
+      "expectedPoints": 126.79
     },
     {
       "owner": "Man",
-      "expectedPoints": 102.15
+      "expectedPoints": 99.71
     },
     {
       "owner": "Unpicked",
-      "expectedPoints": 6.56
+      "expectedPoints": 7.06
     }
   ],
   "teams": [
+    {
+      "team": "SF",
+      "owner": "Gin",
+      "pick": 15,
+      "actualWins": 11,
+      "actualLosses": 1,
+      "expectedFinalWins": 14.94,
+      "expectedPoints": 32.32,
+      "probabilities": {
+        "playoffs": 1,
+        "divisionTitle": 1,
+        "divisionalRound": 0.978,
+        "conferenceChampionship": 0.701,
+        "superBowlAppearance": 0.513,
+        "superBowlWin": 0.316
+      }
+    },
     {
       "team": "BUF",
       "owner": "Guy",
       "pick": 2,
       "actualWins": 10,
-      "actualLosses": 1,
-      "expectedFinalWins": 14.48,
-      "expectedPoints": 29.4,
+      "actualLosses": 2,
+      "expectedFinalWins": 13.53,
+      "expectedPoints": 27.21,
       "probabilities": {
         "playoffs": 1,
-        "divisionTitle": 1,
-        "divisionalRound": 0.952,
-        "conferenceChampionship": 0.634,
-        "superBowlAppearance": 0.391,
-        "superBowlWin": 0.218
+        "divisionTitle": 0.997,
+        "divisionalRound": 0.912,
+        "conferenceChampionship": 0.592,
+        "superBowlAppearance": 0.347,
+        "superBowlWin": 0.17
       }
     },
     {
-      "team": "SF",
+      "team": "KC",
       "owner": "Gin",
-      "pick": 15,
-      "actualWins": 10,
-      "actualLosses": 1,
-      "expectedFinalWins": 14.65,
-      "expectedPoints": 29.07,
+      "pick": 4,
+      "actualWins": 9,
+      "actualLosses": 3,
+      "expectedFinalWins": 12.6,
+      "expectedPoints": 22.49,
       "probabilities": {
-        "playoffs": 1,
-        "divisionTitle": 0.998,
-        "divisionalRound": 0.962,
-        "conferenceChampionship": 0.596,
-        "superBowlAppearance": 0.379,
-        "superBowlWin": 0.196
+        "playoffs": 0.999,
+        "divisionTitle": 0.625,
+        "divisionalRound": 0.702,
+        "conferenceChampionship": 0.416,
+        "superBowlAppearance": 0.229,
+        "superBowlWin": 0.113
+      }
+    },
+    {
+      "team": "CHI",
+      "owner": "Guy",
+      "pick": 20,
+      "actualWins": 10,
+      "actualLosses": 2,
+      "expectedFinalWins": 13.07,
+      "expectedPoints": 21.33,
+      "probabilities": {
+        "playoffs": 0.991,
+        "divisionTitle": 0.509,
+        "divisionalRound": 0.624,
+        "conferenceChampionship": 0.371,
+        "superBowlAppearance": 0.155,
+        "superBowlWin": 0.08
       }
     },
     {
@@ -69,16 +103,67 @@
       "owner": "Guy",
       "pick": 17,
       "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 11.9,
-      "expectedPoints": 20.99,
+      "actualLosses": 4,
+      "expectedFinalWins": 11.35,
+      "expectedPoints": 19.87,
       "probabilities": {
-        "playoffs": 0.997,
-        "divisionTitle": 0.95,
-        "divisionalRound": 0.681,
-        "conferenceChampionship": 0.351,
-        "superBowlAppearance": 0.172,
-        "superBowlWin": 0.094
+        "playoffs": 0.987,
+        "divisionTitle": 0.959,
+        "divisionalRound": 0.662,
+        "conferenceChampionship": 0.321,
+        "superBowlAppearance": 0.159,
+        "superBowlWin": 0.073
+      }
+    },
+    {
+      "team": "DEN",
+      "owner": "Gin",
+      "pick": 16,
+      "actualWins": 9,
+      "actualLosses": 3,
+      "expectedFinalWins": 12.34,
+      "expectedPoints": 18.53,
+      "probabilities": {
+        "playoffs": 0.993,
+        "divisionTitle": 0.375,
+        "divisionalRound": 0.543,
+        "conferenceChampionship": 0.246,
+        "superBowlAppearance": 0.099,
+        "superBowlWin": 0.038
+      }
+    },
+    {
+      "team": "DET",
+      "owner": "Man",
+      "pick": 7,
+      "actualWins": 9,
+      "actualLosses": 3,
+      "expectedFinalWins": 12.07,
+      "expectedPoints": 18.3,
+      "probabilities": {
+        "playoffs": 0.957,
+        "divisionTitle": 0.232,
+        "divisionalRound": 0.554,
+        "conferenceChampionship": 0.258,
+        "superBowlAppearance": 0.103,
+        "superBowlWin": 0.046
+      }
+    },
+    {
+      "team": "MIN",
+      "owner": "Gin",
+      "pick": 21,
+      "actualWins": 9,
+      "actualLosses": 3,
+      "expectedFinalWins": 12.11,
+      "expectedPoints": 17.85,
+      "probabilities": {
+        "playoffs": 0.98,
+        "divisionTitle": 0.258,
+        "divisionalRound": 0.523,
+        "conferenceChampionship": 0.232,
+        "superBowlAppearance": 0.083,
+        "superBowlWin": 0.036
       }
     },
     {
@@ -86,135 +171,33 @@
       "owner": "Guy",
       "pick": 8,
       "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 12.44,
-      "expectedPoints": 20.91,
-      "probabilities": {
-        "playoffs": 0.998,
-        "divisionTitle": 0.903,
-        "divisionalRound": 0.666,
-        "conferenceChampionship": 0.322,
-        "superBowlAppearance": 0.149,
-        "superBowlWin": 0.078
-      }
-    },
-    {
-      "team": "KC",
-      "owner": "Gin",
-      "pick": 4,
-      "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 12.02,
-      "expectedPoints": 20.17,
-      "probabilities": {
-        "playoffs": 0.997,
-        "divisionTitle": 0.537,
-        "divisionalRound": 0.618,
-        "conferenceChampionship": 0.326,
-        "superBowlAppearance": 0.162,
-        "superBowlWin": 0.089
-      }
-    },
-    {
-      "team": "CHI",
-      "owner": "Guy",
-      "pick": 20,
-      "actualWins": 9,
-      "actualLosses": 2,
-      "expectedFinalWins": 12.39,
-      "expectedPoints": 20.1,
-      "probabilities": {
-        "playoffs": 0.971,
-        "divisionTitle": 0.407,
-        "divisionalRound": 0.587,
-        "conferenceChampionship": 0.328,
-        "superBowlAppearance": 0.161,
-        "superBowlWin": 0.074
-      }
-    },
-    {
-      "team": "DET",
-      "owner": "Man",
-      "pick": 7,
-      "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 11.97,
-      "expectedPoints": 18.84,
-      "probabilities": {
-        "playoffs": 0.942,
-        "divisionTitle": 0.304,
-        "divisionalRound": 0.553,
-        "conferenceChampionship": 0.289,
-        "superBowlAppearance": 0.133,
-        "superBowlWin": 0.062
-      }
-    },
-    {
-      "team": "MIN",
-      "owner": "Gin",
-      "pick": 21,
-      "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 11.84,
-      "expectedPoints": 17.93,
-      "probabilities": {
-        "playoffs": 0.958,
-        "divisionTitle": 0.287,
-        "divisionalRound": 0.516,
-        "conferenceChampionship": 0.252,
-        "superBowlAppearance": 0.104,
-        "superBowlWin": 0.044
-      }
-    },
-    {
-      "team": "DEN",
-      "owner": "Gin",
-      "pick": 16,
-      "actualWins": 8,
-      "actualLosses": 3,
-      "expectedFinalWins": 12.22,
-      "expectedPoints": 17.39,
-      "probabilities": {
-        "playoffs": 0.996,
-        "divisionTitle": 0.463,
-        "divisionalRound": 0.472,
-        "conferenceChampionship": 0.178,
-        "superBowlAppearance": 0.063,
-        "superBowlWin": 0.025
-      }
-    },
-    {
-      "team": "LAR",
-      "owner": "Man",
-      "pick": 1,
-      "actualWins": 7,
       "actualLosses": 4,
-      "expectedFinalWins": 10.45,
-      "expectedPoints": 15.66,
+      "expectedFinalWins": 11.4,
+      "expectedPoints": 17.66,
       "probabilities": {
-        "playoffs": 0.713,
-        "divisionTitle": 0.003,
-        "divisionalRound": 0.424,
-        "conferenceChampionship": 0.207,
-        "superBowlAppearance": 0.117,
-        "superBowlWin": 0.062
+        "playoffs": 0.973,
+        "divisionTitle": 0.592,
+        "divisionalRound": 0.54,
+        "conferenceChampionship": 0.227,
+        "superBowlAppearance": 0.097,
+        "superBowlWin": 0.041
       }
     },
     {
       "team": "PIT",
       "owner": "Man",
       "pick": 19,
-      "actualWins": 7,
+      "actualWins": 8,
       "actualLosses": 4,
-      "expectedFinalWins": 10.69,
-      "expectedPoints": 14.33,
+      "expectedFinalWins": 11.09,
+      "expectedPoints": 15.65,
       "probabilities": {
-        "playoffs": 0.931,
-        "divisionTitle": 0.095,
-        "divisionalRound": 0.345,
-        "conferenceChampionship": 0.12,
-        "superBowlAppearance": 0.041,
-        "superBowlWin": 0.018
+        "playoffs": 0.959,
+        "divisionTitle": 0.381,
+        "divisionalRound": 0.412,
+        "conferenceChampionship": 0.148,
+        "superBowlAppearance": 0.057,
+        "superBowlWin": 0.022
       }
     },
     {
@@ -222,16 +205,50 @@
       "owner": "Man",
       "pick": 24,
       "actualWins": 7.5,
-      "actualLosses": 3,
-      "expectedFinalWins": 9.92,
-      "expectedPoints": 13.28,
+      "actualLosses": 4,
+      "expectedFinalWins": 9.65,
+      "expectedPoints": 13.4,
       "probabilities": {
-        "playoffs": 0.783,
-        "divisionTitle": 0.771,
-        "divisionalRound": 0.273,
-        "conferenceChampionship": 0.083,
-        "superBowlAppearance": 0.021,
+        "playoffs": 0.863,
+        "divisionTitle": 0.86,
+        "divisionalRound": 0.316,
+        "conferenceChampionship": 0.094,
+        "superBowlAppearance": 0.02,
         "superBowlWin": 0.005
+      }
+    },
+    {
+      "team": "LAR",
+      "owner": "Man",
+      "pick": 1,
+      "actualWins": 7,
+      "actualLosses": 5,
+      "expectedFinalWins": 9.8,
+      "expectedPoints": 12.54,
+      "probabilities": {
+        "playoffs": 0.475,
+        "divisionTitle": 0,
+        "divisionalRound": 0.259,
+        "conferenceChampionship": 0.098,
+        "superBowlAppearance": 0.048,
+        "superBowlWin": 0.025
+      }
+    },
+    {
+      "team": "SEA",
+      "owner": "Guy",
+      "pick": 5,
+      "actualWins": 7,
+      "actualLosses": 5,
+      "expectedFinalWins": 10.15,
+      "expectedPoints": 12.26,
+      "probabilities": {
+        "playoffs": 0.426,
+        "divisionTitle": 0,
+        "divisionalRound": 0.209,
+        "conferenceChampionship": 0.069,
+        "superBowlAppearance": 0.034,
+        "superBowlWin": 0.017
       }
     },
     {
@@ -239,116 +256,48 @@
       "owner": "Guy",
       "pick": 26,
       "actualWins": 6,
-      "actualLosses": 5,
-      "expectedFinalWins": 8.77,
-      "expectedPoints": 12.86,
-      "probabilities": {
-        "playoffs": 0.841,
-        "divisionTitle": 0.84,
-        "divisionalRound": 0.336,
-        "conferenceChampionship": 0.115,
-        "superBowlAppearance": 0.035,
-        "superBowlWin": 0.009
-      }
-    },
-    {
-      "team": "SEA",
-      "owner": "Guy",
-      "pick": 5,
-      "actualWins": 6,
-      "actualLosses": 5,
-      "expectedFinalWins": 9.52,
-      "expectedPoints": 10.78,
-      "probabilities": {
-        "playoffs": 0.241,
-        "divisionTitle": 0,
-        "divisionalRound": 0.117,
-        "conferenceChampionship": 0.049,
-        "superBowlAppearance": 0.021,
-        "superBowlWin": 0.009
-      }
-    },
-    {
-      "team": "HOU",
-      "owner": "Gin",
-      "pick": 10,
-      "actualWins": 5,
       "actualLosses": 6,
-      "expectedFinalWins": 8.58,
-      "expectedPoints": 10.25,
+      "expectedFinalWins": 8.51,
+      "expectedPoints": 12.24,
       "probabilities": {
-        "playoffs": 0.434,
-        "divisionTitle": 0.051,
-        "divisionalRound": 0.161,
-        "conferenceChampionship": 0.052,
-        "superBowlAppearance": 0.019,
-        "superBowlWin": 0.008
-      }
-    },
-    {
-      "team": "GB",
-      "owner": "Man",
-      "pick": 13,
-      "actualWins": 6,
-      "actualLosses": 5,
-      "expectedFinalWins": 9.28,
-      "expectedPoints": 9.91,
-      "probabilities": {
-        "playoffs": 0.149,
-        "divisionTitle": 0.002,
-        "divisionalRound": 0.064,
-        "conferenceChampionship": 0.022,
-        "superBowlAppearance": 0.008,
-        "superBowlWin": 0.003
+        "playoffs": 0.785,
+        "divisionTitle": 0.784,
+        "divisionalRound": 0.322,
+        "conferenceChampionship": 0.104,
+        "superBowlAppearance": 0.023,
+        "superBowlWin": 0.007
       }
     },
     {
       "team": "NE",
       "owner": "Guy",
       "pick": 11,
-      "actualWins": 6,
+      "actualWins": 7,
       "actualLosses": 5,
-      "expectedFinalWins": 8.2,
-      "expectedPoints": 9.09,
+      "expectedFinalWins": 9.14,
+      "expectedPoints": 10.55,
       "probabilities": {
-        "playoffs": 0.466,
-        "divisionTitle": 0,
-        "divisionalRound": 0.082,
-        "conferenceChampionship": 0.014,
-        "superBowlAppearance": 0.002,
+        "playoffs": 0.664,
+        "divisionTitle": 0.003,
+        "divisionalRound": 0.131,
+        "conferenceChampionship": 0.025,
+        "superBowlAppearance": 0.005,
         "superBowlWin": 0.001
       }
     },
     {
-      "team": "WSH",
-      "owner": "Gin",
-      "pick": 22,
-      "actualWins": 5.5,
+      "team": "GB",
+      "owner": "Man",
+      "pick": 13,
+      "actualWins": 7,
       "actualLosses": 5,
-      "expectedFinalWins": 8.07,
-      "expectedPoints": 8.85,
+      "expectedFinalWins": 9.6,
+      "expectedPoints": 10.2,
       "probabilities": {
-        "playoffs": 0.175,
-        "divisionTitle": 0.169,
-        "divisionalRound": 0.066,
-        "conferenceChampionship": 0.018,
-        "superBowlAppearance": 0.006,
-        "superBowlWin": 0.001
-      }
-    },
-    {
-      "team": "DAL",
-      "owner": "Guy",
-      "pick": 14,
-      "actualWins": 5,
-      "actualLosses": 7,
-      "expectedFinalWins": 7.47,
-      "expectedPoints": 7.86,
-      "probabilities": {
-        "playoffs": 0.062,
-        "divisionTitle": 0.056,
-        "divisionalRound": 0.03,
-        "conferenceChampionship": 0.014,
+        "playoffs": 0.165,
+        "divisionTitle": 0.001,
+        "divisionalRound": 0.063,
+        "conferenceChampionship": 0.02,
         "superBowlAppearance": 0.006,
         "superBowlWin": 0.002
       }
@@ -357,34 +306,85 @@
       "team": "CLE",
       "owner": "Guy",
       "pick": 29,
-      "actualWins": 6,
+      "actualWins": 7,
       "actualLosses": 5,
-      "expectedFinalWins": 7.6,
-      "expectedPoints": 7.82,
+      "expectedFinalWins": 8.84,
+      "expectedPoints": 9.42,
       "probabilities": {
-        "playoffs": 0.143,
-        "divisionTitle": 0.002,
-        "divisionalRound": 0.016,
-        "conferenceChampionship": 0.002,
-        "superBowlAppearance": 0,
+        "playoffs": 0.309,
+        "divisionTitle": 0.027,
+        "divisionalRound": 0.05,
+        "conferenceChampionship": 0.007,
+        "superBowlAppearance": 0.001,
         "superBowlWin": 0
+      }
+    },
+    {
+      "team": "HOU",
+      "owner": "Gin",
+      "pick": 10,
+      "actualWins": 5,
+      "actualLosses": 7,
+      "expectedFinalWins": 8.16,
+      "expectedPoints": 8.66,
+      "probabilities": {
+        "playoffs": 0.106,
+        "divisionTitle": 0.041,
+        "divisionalRound": 0.046,
+        "conferenceChampionship": 0.017,
+        "superBowlAppearance": 0.007,
+        "superBowlWin": 0.002
       }
     },
     {
       "team": "TB",
       "owner": "Man",
       "pick": 12,
-      "actualWins": 3,
+      "actualWins": 4,
       "actualLosses": 8,
-      "expectedFinalWins": 6.93,
-      "expectedPoints": 7.71,
+      "expectedFinalWins": 7.2,
+      "expectedPoints": 8.35,
       "probabilities": {
-        "playoffs": 0.133,
-        "divisionTitle": 0.131,
-        "divisionalRound": 0.063,
-        "conferenceChampionship": 0.027,
-        "superBowlAppearance": 0.01,
-        "superBowlWin": 0.003
+        "playoffs": 0.2,
+        "divisionTitle": 0.198,
+        "divisionalRound": 0.096,
+        "conferenceChampionship": 0.037,
+        "superBowlAppearance": 0.013,
+        "superBowlWin": 0.005
+      }
+    },
+    {
+      "team": "WSH",
+      "owner": "Gin",
+      "pick": 22,
+      "actualWins": 5.5,
+      "actualLosses": 6,
+      "expectedFinalWins": 7.49,
+      "expectedPoints": 7.96,
+      "probabilities": {
+        "playoffs": 0.114,
+        "divisionTitle": 0.113,
+        "divisionalRound": 0.04,
+        "conferenceChampionship": 0.011,
+        "superBowlAppearance": 0.001,
+        "superBowlWin": 0
+      }
+    },
+    {
+      "team": "DAL",
+      "owner": "Guy",
+      "pick": 14,
+      "actualWins": 5,
+      "actualLosses": 8,
+      "expectedFinalWins": 6.96,
+      "expectedPoints": 7.12,
+      "probabilities": {
+        "playoffs": 0.027,
+        "divisionTitle": 0.027,
+        "divisionalRound": 0.015,
+        "conferenceChampionship": 0.006,
+        "superBowlAppearance": 0.002,
+        "superBowlWin": 0.001
       }
     },
     {
@@ -393,28 +393,11 @@
       "pick": 28,
       "actualWins": 5,
       "actualLosses": 7,
-      "expectedFinalWins": 6.6,
+      "expectedFinalWins": 6.62,
       "expectedPoints": 6.63,
       "probabilities": {
-        "playoffs": 0.022,
+        "playoffs": 0.007,
         "divisionTitle": 0,
-        "divisionalRound": 0.003,
-        "conferenceChampionship": 0,
-        "superBowlAppearance": 0,
-        "superBowlWin": 0
-      }
-    },
-    {
-      "team": "PHI",
-      "owner": "Man",
-      "pick": 6,
-      "actualWins": 4,
-      "actualLosses": 7,
-      "expectedFinalWins": 6.06,
-      "expectedPoints": 6.08,
-      "probabilities": {
-        "playoffs": 0.005,
-        "divisionTitle": 0.005,
         "divisionalRound": 0.001,
         "conferenceChampionship": 0,
         "superBowlAppearance": 0,
@@ -427,10 +410,10 @@
       "pick": 3,
       "actualWins": 4,
       "actualLosses": 8,
-      "expectedFinalWins": 5.88,
+      "expectedFinalWins": 5.9,
       "expectedPoints": 5.9,
       "probabilities": {
-        "playoffs": 0.006,
+        "playoffs": 0.003,
         "divisionTitle": 0,
         "divisionalRound": 0.001,
         "conferenceChampionship": 0,
@@ -444,13 +427,47 @@
       "pick": 30,
       "actualWins": 4,
       "actualLosses": 8,
-      "expectedFinalWins": 5.81,
-      "expectedPoints": 5.83,
+      "expectedFinalWins": 5.76,
+      "expectedPoints": 5.76,
       "probabilities": {
-        "playoffs": 0.008,
+        "playoffs": 0.002,
         "divisionTitle": 0,
-        "divisionalRound": 0.002,
-        "conferenceChampionship": 0.001,
+        "divisionalRound": 0.001,
+        "conferenceChampionship": 0,
+        "superBowlAppearance": 0,
+        "superBowlWin": 0
+      }
+    },
+    {
+      "team": "PHI",
+      "owner": "Man",
+      "pick": 6,
+      "actualWins": 4,
+      "actualLosses": 8,
+      "expectedFinalWins": 5.34,
+      "expectedPoints": 5.34,
+      "probabilities": {
+        "playoffs": 0.001,
+        "divisionTitle": 0.001,
+        "divisionalRound": 0,
+        "conferenceChampionship": 0,
+        "superBowlAppearance": 0,
+        "superBowlWin": 0
+      }
+    },
+    {
+      "team": "ARI",
+      "owner": "Unpicked",
+      "pick": 31,
+      "actualWins": 4,
+      "actualLosses": 9,
+      "expectedFinalWins": 5.19,
+      "expectedPoints": 5.19,
+      "probabilities": {
+        "playoffs": 0,
+        "divisionTitle": 0,
+        "divisionalRound": 0,
+        "conferenceChampionship": 0,
         "superBowlAppearance": 0,
         "superBowlWin": 0
       }
@@ -461,12 +478,29 @@
       "pick": 18,
       "actualWins": 3,
       "actualLosses": 9,
-      "expectedFinalWins": 5.29,
-      "expectedPoints": 5.29,
+      "expectedFinalWins": 5.15,
+      "expectedPoints": 5.15,
       "probabilities": {
-        "playoffs": 0.001,
+        "playoffs": 0,
         "divisionTitle": 0,
         "divisionalRound": 0,
+        "conferenceChampionship": 0,
+        "superBowlAppearance": 0,
+        "superBowlWin": 0
+      }
+    },
+    {
+      "team": "NO",
+      "owner": "Man",
+      "pick": 25,
+      "actualWins": 3,
+      "actualLosses": 9,
+      "expectedFinalWins": 5,
+      "expectedPoints": 5.02,
+      "probabilities": {
+        "playoffs": 0.007,
+        "divisionTitle": 0.007,
+        "divisionalRound": 0.001,
         "conferenceChampionship": 0,
         "superBowlAppearance": 0,
         "superBowlWin": 0
@@ -477,43 +511,26 @@
       "owner": "Guy",
       "pick": 23,
       "actualWins": 3,
-      "actualLosses": 8,
-      "expectedFinalWins": 5.2,
-      "expectedPoints": 5.27,
+      "actualLosses": 9,
+      "expectedFinalWins": 4.73,
+      "expectedPoints": 4.76,
       "probabilities": {
-        "playoffs": 0.019,
-        "divisionTitle": 0.019,
-        "divisionalRound": 0.005,
-        "conferenceChampionship": 0.001,
-        "superBowlAppearance": 0,
-        "superBowlWin": 0
-      }
-    },
-    {
-      "team": "NO",
-      "owner": "Man",
-      "pick": 25,
-      "actualWins": 3,
-      "actualLosses": 8,
-      "expectedFinalWins": 5.18,
-      "expectedPoints": 5.22,
-      "probabilities": {
-        "playoffs": 0.01,
-        "divisionTitle": 0.01,
-        "divisionalRound": 0.003,
+        "playoffs": 0.011,
+        "divisionTitle": 0.011,
+        "divisionalRound": 0.002,
         "conferenceChampionship": 0,
         "superBowlAppearance": 0,
         "superBowlWin": 0
       }
     },
     {
-      "team": "ARI",
-      "owner": "Unpicked",
-      "pick": 31,
-      "actualWins": 3,
-      "actualLosses": 9,
-      "expectedFinalWins": 4.53,
-      "expectedPoints": 4.53,
+      "team": "TEN",
+      "owner": "Gin",
+      "pick": 27,
+      "actualWins": 2,
+      "actualLosses": 10,
+      "expectedFinalWins": 3.57,
+      "expectedPoints": 3.57,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,
@@ -528,26 +545,9 @@
       "owner": "Gin",
       "pick": 9,
       "actualWins": 1,
-      "actualLosses": 10,
-      "expectedFinalWins": 3.16,
-      "expectedPoints": 3.16,
-      "probabilities": {
-        "playoffs": 0,
-        "divisionTitle": 0,
-        "divisionalRound": 0,
-        "conferenceChampionship": 0,
-        "superBowlAppearance": 0,
-        "superBowlWin": 0
-      }
-    },
-    {
-      "team": "TEN",
-      "owner": "Gin",
-      "pick": 27,
-      "actualWins": 1,
-      "actualLosses": 10,
-      "expectedFinalWins": 2.86,
-      "expectedPoints": 2.86,
+      "actualLosses": 11,
+      "expectedFinalWins": 2.88,
+      "expectedPoints": 2.88,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,
@@ -562,9 +562,9 @@
       "owner": "Unpicked",
       "pick": 32,
       "actualWins": 1,
-      "actualLosses": 10,
-      "expectedFinalWins": 2.03,
-      "expectedPoints": 2.03,
+      "actualLosses": 11,
+      "expectedFinalWins": 1.87,
+      "expectedPoints": 1.87,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,
