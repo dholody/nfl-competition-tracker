@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "season": 2026,
   "games": [
     {
@@ -5336,17 +5336,17 @@
       "homeTeamId": "17",
       "awayTeam": "MIN",
       "homeTeam": "NE",
-      "status": "Scheduled",
-      "awayScore": 0,
-      "homeScore": 0,
-      "actualMargin": null,
+      "status": "Final",
+      "awayScore": 10,
+      "homeScore": 9,
+      "actualMargin": -1,
       "awayFpi": 2.743,
       "homeFpi": -3.666,
-      "predictedMargin": -5.1,
-      "predictionError": null,
-      "homeWinProbability": 0.303,
-      "awayWinProbability": 0.694,
-      "predictionSource": "espn"
+      "predictedMargin": -4.4,
+      "predictionError": 3.4,
+      "homeWinProbability": 0.348,
+      "awayWinProbability": 0.652,
+      "predictionSource": "fpi-retrospective"
     },
     {
       "gameId": "401873119",
@@ -5848,10 +5848,10 @@
       "actualMargin": null,
       "awayFpi": -7.916,
       "homeFpi": -2.195,
-      "predictedMargin": 5.7,
+      "predictedMargin": 6.6,
       "predictionError": null,
-      "homeWinProbability": 0.715,
-      "awayWinProbability": 0.283,
+      "homeWinProbability": 0.747,
+      "awayWinProbability": 0.251,
       "predictionSource": "espn"
     },
     {
@@ -6112,10 +6112,10 @@
       "actualMargin": null,
       "awayFpi": 1.207,
       "homeFpi": -7.916,
-      "predictedMargin": -6.6,
+      "predictedMargin": -7.5,
       "predictionError": null,
-      "homeWinProbability": 0.256,
-      "awayWinProbability": 0.742,
+      "homeWinProbability": 0.227,
+      "awayWinProbability": 0.771,
       "predictionSource": "espn"
     },
     {
@@ -6486,10 +6486,10 @@
       "actualMargin": null,
       "awayFpi": -5.825,
       "homeFpi": -7.916,
-      "predictedMargin": 0.8,
+      "predictedMargin": -1,
       "predictionError": null,
-      "homeWinProbability": 0.529,
-      "awayWinProbability": 0.467,
+      "homeWinProbability": 0.458,
+      "awayWinProbability": 0.538,
       "predictionSource": "espn"
     },
     {
@@ -7014,10 +7014,10 @@
       "actualMargin": null,
       "awayFpi": -7.916,
       "homeFpi": -1.082,
-      "predictedMargin": 6,
+      "predictedMargin": 7.7,
       "predictionError": null,
-      "homeWinProbability": 0.729,
-      "awayWinProbability": 0.269,
+      "homeWinProbability": 0.785,
+      "awayWinProbability": 0.214,
       "predictionSource": "espn"
     },
     {
