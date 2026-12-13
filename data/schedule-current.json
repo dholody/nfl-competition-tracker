@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "season": 2026,
   "games": [
     {
@@ -5366,8 +5366,8 @@
       "homeFpi": 3.219,
       "predictedMargin": -1.8,
       "predictionError": null,
-      "homeWinProbability": 0.426,
-      "awayWinProbability": 0.57,
+      "homeWinProbability": 0.425,
+      "awayWinProbability": 0.572,
       "predictionSource": "espn"
     },
     {
@@ -6002,10 +6002,10 @@
       "actualMargin": null,
       "awayFpi": -3.666,
       "homeFpi": 5.74,
-      "predictedMargin": 10.7,
+      "predictedMargin": 10.8,
       "predictionError": null,
-      "homeWinProbability": 0.856,
-      "awayWinProbability": 0.143,
+      "homeWinProbability": 0.857,
+      "awayWinProbability": 0.142,
       "predictionSource": "espn"
     },
     {
@@ -6310,10 +6310,10 @@
       "actualMargin": null,
       "awayFpi": 8.003,
       "homeFpi": 5.74,
-      "predictedMargin": -1.3,
+      "predictedMargin": -1.2,
       "predictionError": null,
-      "homeWinProbability": 0.447,
-      "awayWinProbability": 0.549,
+      "homeWinProbability": 0.449,
+      "awayWinProbability": 0.547,
       "predictionSource": "espn"
     },
     {
@@ -6420,10 +6420,10 @@
       "actualMargin": null,
       "awayFpi": 5.74,
       "homeFpi": -3.917,
-      "predictedMargin": -8.5,
+      "predictedMargin": -8.6,
       "predictionError": null,
-      "homeWinProbability": 0.195,
-      "awayWinProbability": 0.803,
+      "homeWinProbability": 0.194,
+      "awayWinProbability": 0.804,
       "predictionSource": "espn"
     },
     {
@@ -6841,7 +6841,7 @@
       "predictedMargin": 14.8,
       "predictionError": null,
       "homeWinProbability": 0.93,
-      "awayWinProbability": 0.07,
+      "awayWinProbability": 0.069,
       "predictionSource": "espn"
     },
     {
