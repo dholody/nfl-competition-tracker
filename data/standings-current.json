@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "season": 2026,
   "simulations": 10000,
   "pointsSchema": {
@@ -14,15 +14,15 @@
   "owners": [
     {
       "owner": "Guy",
-      "expectedPoints": 147
+      "expectedPoints": 147.15
     },
     {
       "owner": "Gin",
-      "expectedPoints": 128.08
+      "expectedPoints": 127.91
     },
     {
       "owner": "Man",
-      "expectedPoints": 93.9
+      "expectedPoints": 93.91
     },
     {
       "owner": "Unpicked",
@@ -37,14 +37,14 @@
       "actualWins": 12,
       "actualLosses": 1,
       "expectedFinalWins": 15.36,
-      "expectedPoints": 33.68,
+      "expectedPoints": 33.86,
       "probabilities": {
         "playoffs": 1,
         "divisionTitle": 1,
-        "divisionalRound": 0.996,
-        "conferenceChampionship": 0.729,
-        "superBowlAppearance": 0.55,
-        "superBowlWin": 0.356
+        "divisionalRound": 0.997,
+        "conferenceChampionship": 0.731,
+        "superBowlAppearance": 0.559,
+        "superBowlWin": 0.365
       }
     },
     {
@@ -53,14 +53,14 @@
       "pick": 2,
       "actualWins": 11,
       "actualLosses": 2,
-      "expectedFinalWins": 13.93,
-      "expectedPoints": 28.48,
+      "expectedFinalWins": 13.92,
+      "expectedPoints": 28.46,
       "probabilities": {
         "playoffs": 1,
         "divisionTitle": 1,
-        "divisionalRound": 0.935,
-        "conferenceChampionship": 0.631,
-        "superBowlAppearance": 0.394,
+        "divisionalRound": 0.933,
+        "conferenceChampionship": 0.627,
+        "superBowlAppearance": 0.396,
         "superBowlWin": 0.187
       }
     },
@@ -70,15 +70,15 @@
       "pick": 20,
       "actualWins": 11,
       "actualLosses": 2,
-      "expectedFinalWins": 13.12,
-      "expectedPoints": 20.63,
+      "expectedFinalWins": 13.14,
+      "expectedPoints": 20.84,
       "probabilities": {
-        "playoffs": 0.995,
-        "divisionTitle": 0.474,
-        "divisionalRound": 0.595,
-        "conferenceChampionship": 0.337,
-        "superBowlAppearance": 0.128,
-        "superBowlWin": 0.062
+        "playoffs": 0.996,
+        "divisionTitle": 0.475,
+        "divisionalRound": 0.602,
+        "conferenceChampionship": 0.343,
+        "superBowlAppearance": 0.133,
+        "superBowlWin": 0.07
       }
     },
     {
@@ -88,14 +88,14 @@
       "actualWins": 10,
       "actualLosses": 3,
       "expectedFinalWins": 12.62,
-      "expectedPoints": 20.37,
+      "expectedPoints": 20.32,
       "probabilities": {
         "playoffs": 0.998,
-        "divisionTitle": 0.612,
-        "divisionalRound": 0.649,
-        "conferenceChampionship": 0.321,
+        "divisionTitle": 0.613,
+        "divisionalRound": 0.648,
+        "conferenceChampionship": 0.316,
         "superBowlAppearance": 0.138,
-        "superBowlWin": 0.052
+        "superBowlWin": 0.05
       }
     },
     {
@@ -105,14 +105,14 @@
       "actualWins": 9,
       "actualLosses": 4,
       "expectedFinalWins": 11.99,
-      "expectedPoints": 20.17,
+      "expectedPoints": 20.15,
       "probabilities": {
         "playoffs": 0.997,
-        "divisionTitle": 0.388,
-        "divisionalRound": 0.621,
-        "conferenceChampionship": 0.34,
-        "superBowlAppearance": 0.175,
-        "superBowlWin": 0.087
+        "divisionTitle": 0.387,
+        "divisionalRound": 0.628,
+        "conferenceChampionship": 0.342,
+        "superBowlAppearance": 0.174,
+        "superBowlWin": 0.082
       }
     },
     {
@@ -121,15 +121,15 @@
       "pick": 8,
       "actualWins": 9,
       "actualLosses": 4,
-      "expectedFinalWins": 11.91,
-      "expectedPoints": 19.85,
+      "expectedFinalWins": 11.92,
+      "expectedPoints": 19.81,
       "probabilities": {
         "playoffs": 0.993,
-        "divisionTitle": 0.813,
-        "divisionalRound": 0.636,
-        "conferenceChampionship": 0.307,
+        "divisionTitle": 0.812,
+        "divisionalRound": 0.633,
+        "conferenceChampionship": 0.305,
         "superBowlAppearance": 0.14,
-        "superBowlWin": 0.063
+        "superBowlWin": 0.061
       }
     },
     {
@@ -138,14 +138,14 @@
       "pick": 17,
       "actualWins": 9,
       "actualLosses": 4,
-      "expectedFinalWins": 11.64,
-      "expectedPoints": 19,
+      "expectedFinalWins": 11.63,
+      "expectedPoints": 19.07,
       "probabilities": {
         "playoffs": 0.999,
-        "divisionTitle": 0.998,
-        "divisionalRound": 0.615,
-        "conferenceChampionship": 0.267,
-        "superBowlAppearance": 0.111,
+        "divisionTitle": 0.997,
+        "divisionalRound": 0.614,
+        "conferenceChampionship": 0.273,
+        "superBowlAppearance": 0.116,
         "superBowlWin": 0.043
       }
     },
@@ -155,15 +155,15 @@
       "pick": 7,
       "actualWins": 10,
       "actualLosses": 3,
-      "expectedFinalWins": 12.2,
-      "expectedPoints": 18.25,
+      "expectedFinalWins": 12.21,
+      "expectedPoints": 18.23,
       "probabilities": {
-        "playoffs": 0.976,
-        "divisionTitle": 0.238,
-        "divisionalRound": 0.552,
-        "conferenceChampionship": 0.253,
-        "superBowlAppearance": 0.09,
-        "superBowlWin": 0.039
+        "playoffs": 0.975,
+        "divisionTitle": 0.24,
+        "divisionalRound": 0.549,
+        "conferenceChampionship": 0.251,
+        "superBowlAppearance": 0.089,
+        "superBowlWin": 0.04
       }
     },
     {
@@ -172,15 +172,15 @@
       "pick": 21,
       "actualWins": 10,
       "actualLosses": 3,
-      "expectedFinalWins": 12.37,
-      "expectedPoints": 18.18,
+      "expectedFinalWins": 12.35,
+      "expectedPoints": 17.95,
       "probabilities": {
-        "playoffs": 0.995,
-        "divisionTitle": 0.289,
-        "divisionalRound": 0.533,
-        "conferenceChampionship": 0.236,
-        "superBowlAppearance": 0.08,
-        "superBowlWin": 0.035
+        "playoffs": 0.994,
+        "divisionTitle": 0.285,
+        "divisionalRound": 0.522,
+        "conferenceChampionship": 0.227,
+        "superBowlAppearance": 0.072,
+        "superBowlWin": 0.029
       }
     },
     {
@@ -189,14 +189,14 @@
       "pick": 5,
       "actualWins": 8,
       "actualLosses": 5,
-      "expectedFinalWins": 10.54,
-      "expectedPoints": 13.99,
+      "expectedFinalWins": 10.55,
+      "expectedPoints": 13.95,
       "probabilities": {
-        "playoffs": 0.616,
+        "playoffs": 0.623,
         "divisionTitle": 0,
-        "divisionalRound": 0.327,
-        "conferenceChampionship": 0.117,
-        "superBowlAppearance": 0.062,
+        "divisionalRound": 0.332,
+        "conferenceChampionship": 0.115,
+        "superBowlAppearance": 0.057,
         "superBowlWin": 0.032
       }
     },
@@ -206,15 +206,15 @@
       "pick": 19,
       "actualWins": 8,
       "actualLosses": 5,
-      "expectedFinalWins": 10.53,
+      "expectedFinalWins": 10.54,
       "expectedPoints": 13.71,
       "probabilities": {
-        "playoffs": 0.913,
-        "divisionTitle": 0.129,
-        "divisionalRound": 0.313,
-        "conferenceChampionship": 0.091,
-        "superBowlAppearance": 0.031,
-        "superBowlWin": 0.009
+        "playoffs": 0.915,
+        "divisionTitle": 0.135,
+        "divisionalRound": 0.315,
+        "conferenceChampionship": 0.094,
+        "superBowlAppearance": 0.028,
+        "superBowlWin": 0.008
       }
     },
     {
@@ -223,15 +223,15 @@
       "pick": 26,
       "actualWins": 7,
       "actualLosses": 6,
-      "expectedFinalWins": 8.9,
-      "expectedPoints": 13.19,
+      "expectedFinalWins": 8.88,
+      "expectedPoints": 13.12,
       "probabilities": {
-        "playoffs": 0.862,
-        "divisionTitle": 0.861,
-        "divisionalRound": 0.363,
+        "playoffs": 0.851,
+        "divisionTitle": 0.851,
+        "divisionalRound": 0.36,
         "conferenceChampionship": 0.126,
-        "superBowlAppearance": 0.03,
-        "superBowlWin": 0.012
+        "superBowlAppearance": 0.031,
+        "superBowlWin": 0.009
       }
     },
     {
@@ -241,12 +241,12 @@
       "actualWins": 7.5,
       "actualLosses": 5,
       "expectedFinalWins": 9.39,
-      "expectedPoints": 12.39,
+      "expectedPoints": 12.41,
       "probabilities": {
-        "playoffs": 0.696,
-        "divisionTitle": 0.695,
-        "divisionalRound": 0.251,
-        "conferenceChampionship": 0.077,
+        "playoffs": 0.702,
+        "divisionTitle": 0.7,
+        "divisionalRound": 0.25,
+        "conferenceChampionship": 0.079,
         "superBowlAppearance": 0.014,
         "superBowlWin": 0.003
       }
@@ -257,15 +257,15 @@
       "pick": 1,
       "actualWins": 7,
       "actualLosses": 6,
-      "expectedFinalWins": 9.32,
-      "expectedPoints": 10.91,
+      "expectedFinalWins": 9.3,
+      "expectedPoints": 10.84,
       "probabilities": {
-        "playoffs": 0.312,
+        "playoffs": 0.307,
         "divisionTitle": 0,
-        "divisionalRound": 0.159,
-        "conferenceChampionship": 0.052,
-        "superBowlAppearance": 0.025,
-        "superBowlWin": 0.013
+        "divisionalRound": 0.157,
+        "conferenceChampionship": 0.05,
+        "superBowlAppearance": 0.024,
+        "superBowlWin": 0.012
       }
     },
     {
@@ -274,14 +274,14 @@
       "pick": 29,
       "actualWins": 8,
       "actualLosses": 5,
-      "expectedFinalWins": 9.46,
-      "expectedPoints": 10.72,
+      "expectedFinalWins": 9.44,
+      "expectedPoints": 10.68,
       "probabilities": {
-        "playoffs": 0.58,
-        "divisionTitle": 0.058,
-        "divisionalRound": 0.114,
-        "conferenceChampionship": 0.02,
-        "superBowlAppearance": 0.005,
+        "playoffs": 0.577,
+        "divisionTitle": 0.053,
+        "divisionalRound": 0.112,
+        "conferenceChampionship": 0.021,
+        "superBowlAppearance": 0.003,
         "superBowlWin": 0.001
       }
     },
@@ -294,10 +294,10 @@
       "expectedFinalWins": 8.83,
       "expectedPoints": 9.96,
       "probabilities": {
-        "playoffs": 0.506,
+        "playoffs": 0.507,
         "divisionTitle": 0,
-        "divisionalRound": 0.11,
-        "conferenceChampionship": 0.022,
+        "divisionalRound": 0.111,
+        "conferenceChampionship": 0.021,
         "superBowlAppearance": 0.005,
         "superBowlWin": 0.001
       }
@@ -308,15 +308,15 @@
       "pick": 13,
       "actualWins": 7,
       "actualLosses": 6,
-      "expectedFinalWins": 9.27,
-      "expectedPoints": 9.64,
+      "expectedFinalWins": 9.26,
+      "expectedPoints": 9.62,
       "probabilities": {
-        "playoffs": 0.101,
+        "playoffs": 0.098,
         "divisionTitle": 0,
         "divisionalRound": 0.04,
-        "conferenceChampionship": 0.011,
-        "superBowlAppearance": 0.005,
-        "superBowlWin": 0.001
+        "conferenceChampionship": 0.01,
+        "superBowlAppearance": 0.004,
+        "superBowlWin": 0.002
       }
     },
     {
@@ -325,14 +325,14 @@
       "pick": 22,
       "actualWins": 6.5,
       "actualLosses": 6,
-      "expectedFinalWins": 8.22,
-      "expectedPoints": 9.45,
+      "expectedFinalWins": 8.2,
+      "expectedPoints": 9.42,
       "probabilities": {
-        "playoffs": 0.278,
-        "divisionTitle": 0.278,
-        "divisionalRound": 0.104,
-        "conferenceChampionship": 0.031,
-        "superBowlAppearance": 0.007,
+        "playoffs": 0.271,
+        "divisionTitle": 0.27,
+        "divisionalRound": 0.103,
+        "conferenceChampionship": 0.032,
+        "superBowlAppearance": 0.008,
         "superBowlWin": 0.002
       }
     },
@@ -342,14 +342,14 @@
       "pick": 12,
       "actualWins": 5,
       "actualLosses": 8,
-      "expectedFinalWins": 7.64,
-      "expectedPoints": 8.45,
+      "expectedFinalWins": 7.66,
+      "expectedPoints": 8.55,
       "probabilities": {
-        "playoffs": 0.141,
-        "divisionTitle": 0.139,
-        "divisionalRound": 0.067,
-        "conferenceChampionship": 0.027,
-        "superBowlAppearance": 0.008,
+        "playoffs": 0.152,
+        "divisionTitle": 0.148,
+        "divisionalRound": 0.076,
+        "conferenceChampionship": 0.03,
+        "superBowlAppearance": 0.009,
         "superBowlWin": 0.003
       }
     },
@@ -360,10 +360,10 @@
       "actualWins": 5,
       "actualLosses": 8,
       "expectedFinalWins": 7.64,
-      "expectedPoints": 7.7,
+      "expectedPoints": 7.69,
       "probabilities": {
         "playoffs": 0.012,
-        "divisionTitle": 0.002,
+        "divisionTitle": 0.003,
         "divisionalRound": 0.006,
         "conferenceChampionship": 0.002,
         "superBowlAppearance": 0.001,
@@ -376,15 +376,15 @@
       "pick": 14,
       "actualWins": 5,
       "actualLosses": 8,
-      "expectedFinalWins": 6.95,
-      "expectedPoints": 7.1,
+      "expectedFinalWins": 6.97,
+      "expectedPoints": 7.15,
       "probabilities": {
-        "playoffs": 0.028,
-        "divisionTitle": 0.028,
-        "divisionalRound": 0.013,
+        "playoffs": 0.03,
+        "divisionTitle": 0.03,
+        "divisionalRound": 0.015,
         "conferenceChampionship": 0.006,
-        "superBowlAppearance": 0.001,
-        "superBowlWin": 0
+        "superBowlAppearance": 0.002,
+        "superBowlWin": 0.001
       }
     },
     {
@@ -393,8 +393,8 @@
       "pick": 28,
       "actualWins": 5,
       "actualLosses": 8,
-      "expectedFinalWins": 6.17,
-      "expectedPoints": 6.17,
+      "expectedFinalWins": 6.16,
+      "expectedPoints": 6.16,
       "probabilities": {
         "playoffs": 0.001,
         "divisionTitle": 0,
@@ -410,8 +410,8 @@
       "pick": 18,
       "actualWins": 4,
       "actualLosses": 9,
-      "expectedFinalWins": 5.65,
-      "expectedPoints": 5.65,
+      "expectedFinalWins": 5.66,
+      "expectedPoints": 5.66,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,
@@ -427,10 +427,10 @@
       "pick": 3,
       "actualWins": 4,
       "actualLosses": 9,
-      "expectedFinalWins": 5.54,
-      "expectedPoints": 5.54,
+      "expectedFinalWins": 5.55,
+      "expectedPoints": 5.55,
       "probabilities": {
-        "playoffs": 0,
+        "playoffs": 0.001,
         "divisionTitle": 0,
         "divisionalRound": 0,
         "conferenceChampionship": 0,
@@ -444,10 +444,10 @@
       "pick": 30,
       "actualWins": 4,
       "actualLosses": 9,
-      "expectedFinalWins": 5.5,
-      "expectedPoints": 5.5,
+      "expectedFinalWins": 5.52,
+      "expectedPoints": 5.52,
       "probabilities": {
-        "playoffs": 0.001,
+        "playoffs": 0,
         "divisionTitle": 0,
         "divisionalRound": 0,
         "conferenceChampionship": 0,
@@ -478,8 +478,8 @@
       "pick": 25,
       "actualWins": 3,
       "actualLosses": 10,
-      "expectedFinalWins": 4.82,
-      "expectedPoints": 4.82,
+      "expectedFinalWins": 4.79,
+      "expectedPoints": 4.79,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,
@@ -512,11 +512,11 @@
       "pick": 23,
       "actualWins": 3,
       "actualLosses": 10,
-      "expectedFinalWins": 4.08,
-      "expectedPoints": 4.08,
+      "expectedFinalWins": 4.1,
+      "expectedPoints": 4.11,
       "probabilities": {
-        "playoffs": 0,
-        "divisionTitle": 0,
+        "playoffs": 0.001,
+        "divisionTitle": 0.001,
         "divisionalRound": 0,
         "conferenceChampionship": 0,
         "superBowlAppearance": 0,
@@ -529,8 +529,8 @@
       "pick": 27,
       "actualWins": 2,
       "actualLosses": 11,
-      "expectedFinalWins": 3.54,
-      "expectedPoints": 3.54,
+      "expectedFinalWins": 3.53,
+      "expectedPoints": 3.53,
       "probabilities": {
         "playoffs": 0,
         "divisionTitle": 0,

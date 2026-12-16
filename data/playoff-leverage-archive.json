@@ -26810,7 +26810,7 @@
     "weekKey": "2026-12-08"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "season": 2026,
     "simulations": 10000,
     "games": [
@@ -26833,8 +26833,8 @@
         "away": "SEA",
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 65,
-        "awayPlayoffOddsIfLoss": 35.2
+        "awayPlayoffOddsIfWin": 65.7,
+        "awayPlayoffOddsIfLoss": 35.7
       },
       {
         "gameId": "401873126",
@@ -26845,7 +26845,7 @@
         "homePlayoffOddsIfWin": 100,
         "homePlayoffOddsIfLoss": 100,
         "awayPlayoffOddsIfWin": 100,
-        "awayPlayoffOddsIfLoss": 99.1
+        "awayPlayoffOddsIfLoss": 99.4
       },
       {
         "gameId": "401873133",
@@ -26853,8 +26853,8 @@
         "date": "2026-12-20T18:00Z",
         "home": "GB",
         "away": "MIA",
-        "homePlayoffOddsIfWin": 11.3,
-        "homePlayoffOddsIfLoss": 2.2,
+        "homePlayoffOddsIfWin": 11.1,
+        "homePlayoffOddsIfLoss": 1.5,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -26875,10 +26875,10 @@
         "date": "2026-12-20T18:00Z",
         "home": "NYG",
         "away": "CLE",
-        "homePlayoffOddsIfWin": 82,
-        "homePlayoffOddsIfLoss": 50.4,
-        "awayPlayoffOddsIfWin": 75.5,
-        "awayPlayoffOddsIfLoss": 46.7
+        "homePlayoffOddsIfWin": 82.7,
+        "homePlayoffOddsIfLoss": 50.3,
+        "awayPlayoffOddsIfWin": 76,
+        "awayPlayoffOddsIfLoss": 46.2
       },
       {
         "gameId": "401873128",
@@ -26886,9 +26886,9 @@
         "date": "2026-12-20T18:00Z",
         "home": "PIT",
         "away": "BAL",
-        "homePlayoffOddsIfWin": 96.1,
-        "homePlayoffOddsIfLoss": 81.3,
-        "awayPlayoffOddsIfWin": 0.1,
+        "homePlayoffOddsIfWin": 96.7,
+        "homePlayoffOddsIfLoss": 80.6,
+        "awayPlayoffOddsIfWin": 0.2,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -26897,8 +26897,8 @@
         "date": "2026-12-20T18:00Z",
         "home": "TB",
         "away": "NO",
-        "homePlayoffOddsIfWin": 17.8,
-        "homePlayoffOddsIfLoss": 2,
+        "homePlayoffOddsIfWin": 18.9,
+        "homePlayoffOddsIfLoss": 2.3,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -26908,9 +26908,9 @@
         "date": "2026-12-20T18:00Z",
         "home": "WSH",
         "away": "ATL",
-        "homePlayoffOddsIfWin": 33.1,
-        "homePlayoffOddsIfLoss": 9.2,
-        "awayPlayoffOddsIfWin": 0.2,
+        "homePlayoffOddsIfWin": 32,
+        "homePlayoffOddsIfLoss": 9.6,
+        "awayPlayoffOddsIfWin": 0.5,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -26919,10 +26919,10 @@
         "date": "2026-12-20T18:00Z",
         "home": "CAR",
         "away": "CIN",
-        "homePlayoffOddsIfWin": 91.6,
-        "homePlayoffOddsIfLoss": 82.9,
+        "homePlayoffOddsIfWin": 91.2,
+        "homePlayoffOddsIfLoss": 81.5,
         "awayPlayoffOddsIfWin": 99.8,
-        "awayPlayoffOddsIfLoss": 98.6
+        "awayPlayoffOddsIfLoss": 98.3
       },
       {
         "gameId": "401873132",
@@ -26943,7 +26943,7 @@
         "away": "NYJ",
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 0.1,
+        "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -26952,10 +26952,10 @@
         "date": "2026-12-20T21:25Z",
         "home": "LV",
         "away": "DEN",
-        "homePlayoffOddsIfWin": 0.4,
+        "homePlayoffOddsIfWin": 0.6,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 100,
-        "awayPlayoffOddsIfLoss": 98.8
+        "awayPlayoffOddsIfLoss": 99
       },
       {
         "gameId": "401873136",
@@ -26963,10 +26963,10 @@
         "date": "2026-12-20T21:25Z",
         "home": "LAR",
         "away": "DAL",
-        "homePlayoffOddsIfWin": 37.3,
-        "homePlayoffOddsIfLoss": 17,
-        "awayPlayoffOddsIfWin": 7.7,
-        "awayPlayoffOddsIfLoss": 0.6
+        "homePlayoffOddsIfWin": 37,
+        "homePlayoffOddsIfLoss": 16.9,
+        "awayPlayoffOddsIfWin": 8,
+        "awayPlayoffOddsIfLoss": 0.7
       },
       {
         "gameId": "401873138",
@@ -26975,9 +26975,9 @@
         "home": "MIN",
         "away": "DET",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99,
-        "awayPlayoffOddsIfWin": 99.8,
-        "awayPlayoffOddsIfLoss": 95.4
+        "homePlayoffOddsIfLoss": 98.9,
+        "awayPlayoffOddsIfWin": 99.7,
+        "awayPlayoffOddsIfLoss": 95.2
       },
       {
         "gameId": "401873139",
@@ -26986,9 +26986,9 @@
         "home": "KC",
         "away": "NE",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 97.7,
-        "awayPlayoffOddsIfWin": 77.8,
-        "awayPlayoffOddsIfLoss": 45.9
+        "homePlayoffOddsIfLoss": 98.1,
+        "awayPlayoffOddsIfWin": 78.3,
+        "awayPlayoffOddsIfLoss": 46.1
       },
       {
         "gameId": "401873140",
@@ -27008,9 +27008,9 @@
         "home": "CHI",
         "away": "GB",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 98.6,
-        "awayPlayoffOddsIfWin": 22.9,
-        "awayPlayoffOddsIfLoss": 2.5
+        "homePlayoffOddsIfLoss": 98.9,
+        "awayPlayoffOddsIfWin": 21.8,
+        "awayPlayoffOddsIfLoss": 2.8
       },
       {
         "gameId": "401873142",
@@ -27019,7 +27019,7 @@
         "home": "DEN",
         "away": "BUF",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99.6,
+        "homePlayoffOddsIfLoss": 99.7,
         "awayPlayoffOddsIfWin": 100,
         "awayPlayoffOddsIfLoss": 100
       },
@@ -27029,10 +27029,10 @@
         "date": "2026-12-26T01:15Z",
         "home": "SEA",
         "away": "LAR",
-        "homePlayoffOddsIfWin": 83.9,
-        "homePlayoffOddsIfLoss": 35,
-        "awayPlayoffOddsIfWin": 56.4,
-        "awayPlayoffOddsIfLoss": 9.9
+        "homePlayoffOddsIfWin": 84,
+        "homePlayoffOddsIfLoss": 36.6,
+        "awayPlayoffOddsIfWin": 55.1,
+        "awayPlayoffOddsIfLoss": 10
       },
       {
         "gameId": "401873145",
@@ -27043,7 +27043,7 @@
         "homePlayoffOddsIfWin": 0.1,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 99.8,
-        "awayPlayoffOddsIfLoss": 98.3
+        "awayPlayoffOddsIfLoss": 97.9
       },
       {
         "gameId": "401873147",
@@ -27052,9 +27052,9 @@
         "home": "MIN",
         "away": "WSH",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 98.4,
-        "awayPlayoffOddsIfWin": 49.3,
-        "awayPlayoffOddsIfLoss": 18.1
+        "homePlayoffOddsIfLoss": 98.1,
+        "awayPlayoffOddsIfWin": 47.2,
+        "awayPlayoffOddsIfLoss": 18.4
       },
       {
         "gameId": "401873146",
@@ -27062,10 +27062,10 @@
         "date": "2026-12-27T18:00Z",
         "home": "ATL",
         "away": "TB",
-        "homePlayoffOddsIfWin": 0.2,
+        "homePlayoffOddsIfWin": 0.5,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 17.4,
-        "awayPlayoffOddsIfLoss": 1.6
+        "awayPlayoffOddsIfWin": 18.6,
+        "awayPlayoffOddsIfLoss": 2.3
       },
       {
         "gameId": "401873150",
@@ -27095,10 +27095,10 @@
         "date": "2026-12-27T18:00Z",
         "home": "NYJ",
         "away": "NE",
-        "homePlayoffOddsIfWin": 0.2,
+        "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 67.5,
-        "awayPlayoffOddsIfLoss": 30.6
+        "awayPlayoffOddsIfWin": 67.1,
+        "awayPlayoffOddsIfLoss": 31.1
       },
       {
         "gameId": "401873144",
@@ -27106,10 +27106,10 @@
         "date": "2026-12-27T18:00Z",
         "home": "PIT",
         "away": "CAR",
-        "homePlayoffOddsIfWin": 96.3,
-        "homePlayoffOddsIfLoss": 84.3,
-        "awayPlayoffOddsIfWin": 91.2,
-        "awayPlayoffOddsIfLoss": 82.7
+        "homePlayoffOddsIfWin": 95.9,
+        "homePlayoffOddsIfLoss": 85.2,
+        "awayPlayoffOddsIfWin": 90.5,
+        "awayPlayoffOddsIfLoss": 81.4
       },
       {
         "gameId": "401873149",
@@ -27119,8 +27119,8 @@
         "away": "CLE",
         "homePlayoffOddsIfWin": 0.1,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 77.4,
-        "awayPlayoffOddsIfLoss": 44.3
+        "awayPlayoffOddsIfWin": 78,
+        "awayPlayoffOddsIfLoss": 43.6
       },
       {
         "gameId": "401873152",
@@ -27139,8 +27139,8 @@
         "date": "2026-12-27T21:25Z",
         "home": "KC",
         "away": "SF",
-        "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99.5,
+        "homePlayoffOddsIfWin": 99.9,
+        "homePlayoffOddsIfLoss": 99.6,
         "awayPlayoffOddsIfWin": 100,
         "awayPlayoffOddsIfLoss": 100
       },
@@ -27150,8 +27150,8 @@
         "date": "2026-12-28T01:20Z",
         "home": "DAL",
         "away": "JAX",
-        "homePlayoffOddsIfWin": 6.2,
-        "homePlayoffOddsIfLoss": 0.7,
+        "homePlayoffOddsIfWin": 6.8,
+        "homePlayoffOddsIfLoss": 0.6,
         "awayPlayoffOddsIfWin": 100,
         "awayPlayoffOddsIfLoss": 99.7
       },
@@ -27162,9 +27162,9 @@
         "home": "DET",
         "away": "NYG",
         "homePlayoffOddsIfWin": 99.3,
-        "homePlayoffOddsIfLoss": 92,
-        "awayPlayoffOddsIfWin": 89.3,
-        "awayPlayoffOddsIfLoss": 63.6
+        "homePlayoffOddsIfLoss": 91.5,
+        "awayPlayoffOddsIfWin": 89.9,
+        "awayPlayoffOddsIfLoss": 64.3
       },
       {
         "gameId": "401873156",
@@ -27173,8 +27173,8 @@
         "home": "CIN",
         "away": "BAL",
         "homePlayoffOddsIfWin": 99.8,
-        "homePlayoffOddsIfLoss": 97.7,
-        "awayPlayoffOddsIfWin": 0.1,
+        "homePlayoffOddsIfLoss": 97.4,
+        "awayPlayoffOddsIfWin": 0.2,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -27183,8 +27183,8 @@
         "date": "2027-01-03T05:00Z",
         "home": "NE",
         "away": "DEN",
-        "homePlayoffOddsIfWin": 73.1,
-        "homePlayoffOddsIfLoss": 36.6,
+        "homePlayoffOddsIfWin": 73,
+        "homePlayoffOddsIfLoss": 37.7,
         "awayPlayoffOddsIfWin": 100,
         "awayPlayoffOddsIfLoss": 99.5
       },
@@ -27197,7 +27197,7 @@
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 99.9,
-        "awayPlayoffOddsIfLoss": 98.7
+        "awayPlayoffOddsIfLoss": 98.9
       },
       {
         "gameId": "401873159",
@@ -27205,10 +27205,10 @@
         "date": "2027-01-03T05:00Z",
         "home": "TB",
         "away": "LAR",
-        "homePlayoffOddsIfWin": 26.6,
-        "homePlayoffOddsIfLoss": 6.4,
-        "awayPlayoffOddsIfWin": 39.3,
-        "awayPlayoffOddsIfLoss": 18.2
+        "homePlayoffOddsIfWin": 28.3,
+        "homePlayoffOddsIfLoss": 6.9,
+        "awayPlayoffOddsIfWin": 39,
+        "awayPlayoffOddsIfLoss": 17.7
       },
       {
         "gameId": "401873160",
@@ -27217,9 +27217,9 @@
         "home": "JAX",
         "away": "WSH",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99.5,
-        "awayPlayoffOddsIfWin": 53.3,
-        "awayPlayoffOddsIfLoss": 21.4
+        "homePlayoffOddsIfLoss": 99.3,
+        "awayPlayoffOddsIfWin": 52.3,
+        "awayPlayoffOddsIfLoss": 21.2
       },
       {
         "gameId": "401873164",
@@ -27227,7 +27227,7 @@
         "date": "2027-01-03T18:00Z",
         "home": "ATL",
         "away": "NO",
-        "homePlayoffOddsIfWin": 0.1,
+        "homePlayoffOddsIfWin": 0.2,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
@@ -27238,8 +27238,8 @@
         "date": "2027-01-03T18:00Z",
         "home": "CLE",
         "away": "IND",
-        "homePlayoffOddsIfWin": 76.4,
-        "homePlayoffOddsIfLoss": 41,
+        "homePlayoffOddsIfWin": 75.8,
+        "homePlayoffOddsIfLoss": 41.4,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -27249,10 +27249,10 @@
         "date": "2027-01-03T18:00Z",
         "home": "DAL",
         "away": "NYG",
-        "homePlayoffOddsIfWin": 4,
+        "homePlayoffOddsIfWin": 4.3,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 87.4,
-        "awayPlayoffOddsIfLoss": 61.9
+        "awayPlayoffOddsIfWin": 88.7,
+        "awayPlayoffOddsIfLoss": 62.2
       },
       {
         "gameId": "401873166",
@@ -27263,7 +27263,7 @@
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 96.5,
-        "awayPlayoffOddsIfLoss": 80.6
+        "awayPlayoffOddsIfLoss": 80.9
       },
       {
         "gameId": "401873161",
@@ -27282,10 +27282,10 @@
         "date": "2027-01-03T18:00Z",
         "home": "NYJ",
         "away": "MIN",
-        "homePlayoffOddsIfWin": 0.3,
+        "homePlayoffOddsIfWin": 0.1,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 99.9,
-        "awayPlayoffOddsIfLoss": 98.5
+        "awayPlayoffOddsIfWin": 100,
+        "awayPlayoffOddsIfLoss": 98.2
       },
       {
         "gameId": "401873167",
@@ -27293,10 +27293,10 @@
         "date": "2027-01-03T18:00Z",
         "home": "CAR",
         "away": "SEA",
-        "homePlayoffOddsIfWin": 95.1,
-        "homePlayoffOddsIfLoss": 81.7,
-        "awayPlayoffOddsIfWin": 71.8,
-        "awayPlayoffOddsIfLoss": 41.1
+        "homePlayoffOddsIfWin": 93.9,
+        "homePlayoffOddsIfLoss": 80.7,
+        "awayPlayoffOddsIfWin": 72,
+        "awayPlayoffOddsIfLoss": 42.8
       },
       {
         "gameId": "401873168",
@@ -27306,7 +27306,7 @@
         "away": "LV",
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 0.1,
+        "awayPlayoffOddsIfWin": 0.2,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -27316,9 +27316,9 @@
         "home": "CHI",
         "away": "DET",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 98.8,
+        "homePlayoffOddsIfLoss": 99.1,
         "awayPlayoffOddsIfWin": 99.8,
-        "awayPlayoffOddsIfLoss": 96
+        "awayPlayoffOddsIfLoss": 95.8
       },
       {
         "gameId": "401873170",
@@ -27337,8 +27337,8 @@
         "date": "2027-01-05T01:15Z",
         "home": "GB",
         "away": "HOU",
-        "homePlayoffOddsIfWin": 16.6,
-        "homePlayoffOddsIfLoss": 2.9,
+        "homePlayoffOddsIfWin": 15.5,
+        "homePlayoffOddsIfLoss": 3.3,
         "awayPlayoffOddsIfWin": 2.6,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -27350,7 +27350,7 @@
         "away": "NYJ",
         "homePlayoffOddsIfWin": 100,
         "homePlayoffOddsIfLoss": 100,
-        "awayPlayoffOddsIfWin": 0.6,
+        "awayPlayoffOddsIfWin": 0.1,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -27360,9 +27360,9 @@
         "home": "CIN",
         "away": "CLE",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 96.4,
-        "awayPlayoffOddsIfWin": 84.8,
-        "awayPlayoffOddsIfLoss": 52.1
+        "homePlayoffOddsIfLoss": 95.9,
+        "awayPlayoffOddsIfWin": 84.3,
+        "awayPlayoffOddsIfLoss": 52
       },
       {
         "gameId": "401873179",
@@ -27371,7 +27371,7 @@
         "home": "DEN",
         "away": "LAC",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99.2,
+        "homePlayoffOddsIfLoss": 99.4,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -27381,10 +27381,10 @@
         "date": "2027-01-10T05:00Z",
         "home": "GB",
         "away": "DET",
-        "homePlayoffOddsIfWin": 18.1,
-        "homePlayoffOddsIfLoss": 2.1,
+        "homePlayoffOddsIfWin": 18.6,
+        "homePlayoffOddsIfLoss": 1.4,
         "awayPlayoffOddsIfWin": 100,
-        "awayPlayoffOddsIfLoss": 95.2
+        "awayPlayoffOddsIfLoss": 94.9
       },
       {
         "gameId": "401873177",
@@ -27395,7 +27395,7 @@
         "homePlayoffOddsIfWin": 0.1,
         "homePlayoffOddsIfLoss": 0,
         "awayPlayoffOddsIfWin": 100,
-        "awayPlayoffOddsIfLoss": 99.6
+        "awayPlayoffOddsIfLoss": 99.5
       },
       {
         "gameId": "401873178",
@@ -27404,8 +27404,8 @@
         "home": "KC",
         "away": "LV",
         "homePlayoffOddsIfWin": 99.8,
-        "homePlayoffOddsIfLoss": 97.4,
-        "awayPlayoffOddsIfWin": 1.1,
+        "homePlayoffOddsIfLoss": 98.1,
+        "awayPlayoffOddsIfWin": 1.2,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -27414,10 +27414,10 @@
         "date": "2027-01-10T05:00Z",
         "home": "LAR",
         "away": "SEA",
-        "homePlayoffOddsIfWin": 49.8,
-        "homePlayoffOddsIfLoss": 8.1,
-        "awayPlayoffOddsIfWin": 86.2,
-        "awayPlayoffOddsIfLoss": 41.7
+        "homePlayoffOddsIfWin": 49.3,
+        "homePlayoffOddsIfLoss": 8,
+        "awayPlayoffOddsIfWin": 87,
+        "awayPlayoffOddsIfLoss": 42
       },
       {
         "gameId": "401873173",
@@ -27426,9 +27426,9 @@
         "home": "MIN",
         "away": "CHI",
         "homePlayoffOddsIfWin": 100,
-        "homePlayoffOddsIfLoss": 99.1,
+        "homePlayoffOddsIfLoss": 98.9,
         "awayPlayoffOddsIfWin": 100,
-        "awayPlayoffOddsIfLoss": 98.9
+        "awayPlayoffOddsIfLoss": 99.2
       },
       {
         "gameId": "401873180",
@@ -27436,8 +27436,8 @@
         "date": "2027-01-10T05:00Z",
         "home": "NE",
         "away": "MIA",
-        "homePlayoffOddsIfWin": 58.9,
-        "homePlayoffOddsIfLoss": 24.3,
+        "homePlayoffOddsIfWin": 58.7,
+        "homePlayoffOddsIfLoss": 24.6,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -27449,8 +27449,8 @@
         "away": "TB",
         "homePlayoffOddsIfWin": 0,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 19.4,
-        "awayPlayoffOddsIfLoss": 2.2
+        "awayPlayoffOddsIfWin": 20.9,
+        "awayPlayoffOddsIfLoss": 1.7
       },
       {
         "gameId": "401873182",
@@ -27458,8 +27458,8 @@
         "date": "2027-01-10T05:00Z",
         "home": "NYG",
         "away": "PHI",
-        "homePlayoffOddsIfWin": 78,
-        "homePlayoffOddsIfLoss": 44.7,
+        "homePlayoffOddsIfWin": 78.8,
+        "homePlayoffOddsIfLoss": 45.4,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       },
@@ -27480,10 +27480,10 @@
         "date": "2027-01-10T05:00Z",
         "home": "WSH",
         "away": "DAL",
-        "homePlayoffOddsIfWin": 44.9,
-        "homePlayoffOddsIfLoss": 15,
-        "awayPlayoffOddsIfWin": 4.8,
-        "awayPlayoffOddsIfLoss": 0
+        "homePlayoffOddsIfWin": 45.8,
+        "homePlayoffOddsIfLoss": 13.2,
+        "awayPlayoffOddsIfWin": 5.1,
+        "awayPlayoffOddsIfLoss": 0.1
       },
       {
         "gameId": "401873172",
@@ -27491,9 +27491,9 @@
         "date": "2027-01-10T05:00Z",
         "home": "CAR",
         "away": "ATL",
-        "homePlayoffOddsIfWin": 93.5,
-        "homePlayoffOddsIfLoss": 59.9,
-        "awayPlayoffOddsIfWin": 0.2,
+        "homePlayoffOddsIfWin": 93.1,
+        "homePlayoffOddsIfLoss": 58.5,
+        "awayPlayoffOddsIfWin": 0.4,
         "awayPlayoffOddsIfLoss": 0
       },
       {
@@ -27504,8 +27504,8 @@
         "away": "PIT",
         "homePlayoffOddsIfWin": 0.1,
         "homePlayoffOddsIfLoss": 0,
-        "awayPlayoffOddsIfWin": 97.2,
-        "awayPlayoffOddsIfLoss": 83.1
+        "awayPlayoffOddsIfWin": 97.3,
+        "awayPlayoffOddsIfLoss": 83
       },
       {
         "gameId": "401873187",
@@ -27514,7 +27514,7 @@
         "home": "HOU",
         "away": "TEN",
         "homePlayoffOddsIfWin": 1.5,
-        "homePlayoffOddsIfLoss": 0,
+        "homePlayoffOddsIfLoss": 0.1,
         "awayPlayoffOddsIfWin": 0,
         "awayPlayoffOddsIfLoss": 0
       }
