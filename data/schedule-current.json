@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "season": 2026,
   "games": [
     {
@@ -6269,7 +6269,7 @@
       "predictedMargin": 2.5,
       "predictionError": null,
       "homeWinProbability": 0.592,
-      "awayWinProbability": 0.405,
+      "awayWinProbability": 0.404,
       "predictionSource": "espn"
     },
     {
@@ -6379,7 +6379,7 @@
       "predictedMargin": 8,
       "predictionError": null,
       "homeWinProbability": 0.78,
-      "awayWinProbability": 0.218,
+      "awayWinProbability": 0.219,
       "predictionSource": "espn"
     },
     {
