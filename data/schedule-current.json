@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "season": 2026,
   "games": [
     {
@@ -5688,17 +5688,17 @@
       "homeTeamId": "21",
       "awayTeam": "SEA",
       "homeTeam": "PHI",
-      "status": "Scheduled",
-      "awayScore": 0,
-      "homeScore": 0,
-      "actualMargin": null,
+      "status": "Final",
+      "awayScore": 25,
+      "homeScore": 17,
+      "actualMargin": -8,
       "awayFpi": 4.997,
       "homeFpi": -8.379,
-      "predictedMargin": -11.9,
-      "predictionError": null,
-      "homeWinProbability": 0.118,
-      "awayWinProbability": 0.881,
-      "predictionSource": "espn"
+      "predictedMargin": -11.4,
+      "predictionError": 3.4,
+      "homeWinProbability": 0.164,
+      "awayWinProbability": 0.836,
+      "predictionSource": "fpi-retrospective"
     },
     {
       "gameId": "401873126",
@@ -5710,17 +5710,17 @@
       "homeTeamId": "2",
       "awayTeam": "CHI",
       "homeTeam": "BUF",
-      "status": "Scheduled",
-      "awayScore": 0,
-      "homeScore": 0,
-      "actualMargin": null,
+      "status": "Final",
+      "awayScore": 28,
+      "homeScore": 34,
+      "actualMargin": 6,
       "awayFpi": 4.093,
       "homeFpi": 5.384,
-      "predictedMargin": 2.6,
-      "predictionError": null,
-      "homeWinProbability": 0.603,
-      "awayWinProbability": 0.394,
-      "predictionSource": "espn"
+      "predictedMargin": 3.3,
+      "predictionError": 2.7,
+      "homeWinProbability": 0.616,
+      "awayWinProbability": 0.384,
+      "predictionSource": "fpi-retrospective"
     },
     {
       "gameId": "401873133",
@@ -5740,8 +5740,8 @@
       "homeFpi": 1.542,
       "predictedMargin": 11.6,
       "predictionError": null,
-      "homeWinProbability": 0.871,
-      "awayWinProbability": 0.128,
+      "homeWinProbability": 0.87,
+      "awayWinProbability": 0.129,
       "predictionSource": "espn"
     },
     {
@@ -5760,10 +5760,10 @@
       "actualMargin": null,
       "awayFpi": -2.523,
       "homeFpi": -5.93,
-      "predictedMargin": -1.7,
+      "predictedMargin": -1.8,
       "predictionError": null,
-      "homeWinProbability": 0.428,
-      "awayWinProbability": 0.568,
+      "homeWinProbability": 0.425,
+      "awayWinProbability": 0.571,
       "predictionSource": "espn"
     },
     {
@@ -5782,10 +5782,10 @@
       "actualMargin": null,
       "awayFpi": -4.739,
       "homeFpi": -2.862,
-      "predictedMargin": 3.1,
+      "predictedMargin": 3.2,
       "predictionError": null,
-      "homeWinProbability": 0.626,
-      "awayWinProbability": 0.371,
+      "homeWinProbability": 0.625,
+      "awayWinProbability": 0.372,
       "predictionSource": "espn"
     },
     {
@@ -5806,7 +5806,7 @@
       "homeFpi": 0.087,
       "predictedMargin": 4.5,
       "predictionError": null,
-      "homeWinProbability": 0.671,
+      "homeWinProbability": 0.672,
       "awayWinProbability": 0.326,
       "predictionSource": "espn"
     },
@@ -5828,8 +5828,8 @@
       "homeFpi": 1.054,
       "predictedMargin": 7.5,
       "predictionError": null,
-      "homeWinProbability": 0.779,
-      "awayWinProbability": 0.22,
+      "homeWinProbability": 0.77,
+      "awayWinProbability": 0.228,
       "predictionSource": "espn"
     },
     {
@@ -5850,8 +5850,8 @@
       "homeFpi": -2.275,
       "predictedMargin": 7.5,
       "predictionError": null,
-      "homeWinProbability": 0.772,
-      "awayWinProbability": 0.226,
+      "homeWinProbability": 0.778,
+      "awayWinProbability": 0.221,
       "predictionSource": "espn"
     },
     {
@@ -5870,10 +5870,10 @@
       "actualMargin": null,
       "awayFpi": 3.525,
       "homeFpi": -0.826,
-      "predictedMargin": -3.1,
+      "predictedMargin": -3,
       "predictionError": null,
-      "homeWinProbability": 0.377,
-      "awayWinProbability": 0.62,
+      "homeWinProbability": 0.376,
+      "awayWinProbability": 0.621,
       "predictionSource": "espn"
     },
     {
@@ -5892,7 +5892,7 @@
       "actualMargin": null,
       "awayFpi": 2.456,
       "homeFpi": 1.985,
-      "predictedMargin": 4,
+      "predictedMargin": 4.1,
       "predictionError": null,
       "homeWinProbability": 0.657,
       "awayWinProbability": 0.34,
@@ -5914,10 +5914,10 @@
       "actualMargin": null,
       "awayFpi": -4.373,
       "homeFpi": -9.033,
-      "predictedMargin": -2.7,
+      "predictedMargin": -2.8,
       "predictionError": null,
-      "homeWinProbability": 0.389,
-      "awayWinProbability": 0.608,
+      "homeWinProbability": 0.39,
+      "awayWinProbability": 0.607,
       "predictionSource": "espn"
     },
     {
@@ -5936,10 +5936,10 @@
       "actualMargin": null,
       "awayFpi": 2.122,
       "homeFpi": -8.54,
-      "predictedMargin": -9.4,
+      "predictedMargin": -9.3,
       "predictionError": null,
-      "homeWinProbability": 0.169,
-      "awayWinProbability": 0.83,
+      "homeWinProbability": 0.172,
+      "awayWinProbability": 0.827,
       "predictionSource": "espn"
     },
     {
@@ -5982,8 +5982,8 @@
       "homeFpi": 2.089,
       "predictedMargin": 0.1,
       "predictionError": null,
-      "homeWinProbability": 0.498,
-      "awayWinProbability": 0.498,
+      "homeWinProbability": 0.505,
+      "awayWinProbability": 0.491,
       "predictionSource": "espn"
     },
     {
@@ -6024,10 +6024,10 @@
       "actualMargin": null,
       "awayFpi": 1.985,
       "homeFpi": -8.379,
-      "predictedMargin": -9.1,
+      "predictedMargin": -8.4,
       "predictionError": null,
-      "homeWinProbability": 0.178,
-      "awayWinProbability": 0.821,
+      "homeWinProbability": 0.197,
+      "awayWinProbability": 0.801,
       "predictionSource": "espn"
     },
     {
@@ -6046,10 +6046,10 @@
       "actualMargin": null,
       "awayFpi": 1.542,
       "homeFpi": 4.093,
-      "predictedMargin": 3.3,
+      "predictedMargin": 3.2,
       "predictionError": null,
-      "homeWinProbability": 0.626,
-      "awayWinProbability": 0.371,
+      "homeWinProbability": 0.629,
+      "awayWinProbability": 0.368,
       "predictionSource": "espn"
     },
     {
@@ -6068,10 +6068,10 @@
       "actualMargin": null,
       "awayFpi": 5.384,
       "homeFpi": 2.122,
-      "predictedMargin": -1.7,
+      "predictedMargin": -2.1,
       "predictionError": null,
-      "homeWinProbability": 0.431,
-      "awayWinProbability": 0.565,
+      "homeWinProbability": 0.415,
+      "awayWinProbability": 0.582,
       "predictionSource": "espn"
     },
     {
@@ -6090,10 +6090,10 @@
       "actualMargin": null,
       "awayFpi": 4.322,
       "homeFpi": 4.997,
-      "predictedMargin": 1.2,
+      "predictedMargin": 1.3,
       "predictionError": null,
-      "homeWinProbability": 0.548,
-      "awayWinProbability": 0.448,
+      "homeWinProbability": 0.553,
+      "awayWinProbability": 0.444,
       "predictionSource": "espn"
     },
     {
@@ -6112,10 +6112,10 @@
       "actualMargin": null,
       "awayFpi": 3.525,
       "homeFpi": -2.523,
-      "predictedMargin": -4.8,
+      "predictedMargin": -4.7,
       "predictionError": null,
-      "homeWinProbability": 0.314,
-      "awayWinProbability": 0.684,
+      "homeWinProbability": 0.317,
+      "awayWinProbability": 0.681,
       "predictionSource": "espn"
     },
     {
@@ -6136,8 +6136,8 @@
       "homeFpi": 2.089,
       "predictedMargin": 5,
       "predictionError": null,
-      "homeWinProbability": 0.695,
-      "awayWinProbability": 0.302,
+      "homeWinProbability": 0.692,
+      "awayWinProbability": 0.306,
       "predictionSource": "espn"
     },
     {
@@ -6158,8 +6158,8 @@
       "homeFpi": -8.387,
       "predictedMargin": -7.8,
       "predictionError": null,
-      "homeWinProbability": 0.212,
-      "awayWinProbability": 0.786,
+      "homeWinProbability": 0.215,
+      "awayWinProbability": 0.784,
       "predictionSource": "espn"
     },
     {
@@ -6180,8 +6180,8 @@
       "homeFpi": -9.446,
       "predictedMargin": -4.2,
       "predictionError": null,
-      "homeWinProbability": 0.337,
-      "awayWinProbability": 0.66,
+      "homeWinProbability": 0.341,
+      "awayWinProbability": 0.656,
       "predictionSource": "espn"
     },
     {
@@ -6200,10 +6200,10 @@
       "actualMargin": null,
       "awayFpi": -9.033,
       "homeFpi": -5.634,
-      "predictedMargin": 6,
+      "predictedMargin": 6.2,
       "predictionError": null,
-      "homeWinProbability": 0.728,
-      "awayWinProbability": 0.27,
+      "homeWinProbability": 0.729,
+      "awayWinProbability": 0.268,
       "predictionSource": "espn"
     },
     {
@@ -6224,8 +6224,8 @@
       "homeFpi": -4.373,
       "predictedMargin": -1,
       "predictionError": null,
-      "homeWinProbability": 0.462,
-      "awayWinProbability": 0.534,
+      "homeWinProbability": 0.459,
+      "awayWinProbability": 0.537,
       "predictionSource": "espn"
     },
     {
@@ -6244,10 +6244,10 @@
       "actualMargin": null,
       "awayFpi": -0.826,
       "homeFpi": 0.087,
-      "predictedMargin": 2.1,
+      "predictedMargin": 2.2,
       "predictionError": null,
-      "homeWinProbability": 0.587,
-      "awayWinProbability": 0.41,
+      "homeWinProbability": 0.585,
+      "awayWinProbability": 0.412,
       "predictionSource": "espn"
     },
     {
@@ -6266,10 +6266,10 @@
       "actualMargin": null,
       "awayFpi": -4.739,
       "homeFpi": -3.42,
-      "predictedMargin": 2.5,
+      "predictedMargin": 2.6,
       "predictionError": null,
-      "homeWinProbability": 0.592,
-      "awayWinProbability": 0.404,
+      "homeWinProbability": 0.601,
+      "awayWinProbability": 0.395,
       "predictionSource": "espn"
     },
     {
@@ -6288,10 +6288,10 @@
       "actualMargin": null,
       "awayFpi": -5.93,
       "homeFpi": -8.54,
-      "predictedMargin": -1.8,
+      "predictedMargin": -1.7,
       "predictionError": null,
-      "homeWinProbability": 0.427,
-      "awayWinProbability": 0.57,
+      "homeWinProbability": 0.433,
+      "awayWinProbability": 0.564,
       "predictionSource": "espn"
     },
     {
@@ -6312,8 +6312,8 @@
       "homeFpi": 5.48,
       "predictedMargin": -2,
       "predictionError": null,
-      "homeWinProbability": 0.418,
-      "awayWinProbability": 0.579,
+      "homeWinProbability": 0.416,
+      "awayWinProbability": 0.58,
       "predictionSource": "espn"
     },
     {
@@ -6332,10 +6332,10 @@
       "actualMargin": null,
       "awayFpi": 2.456,
       "homeFpi": 1.017,
-      "predictedMargin": -0.2,
+      "predictedMargin": -0.1,
       "predictionError": null,
-      "homeWinProbability": 0.489,
-      "awayWinProbability": 0.507,
+      "homeWinProbability": 0.492,
+      "awayWinProbability": 0.504,
       "predictionSource": "espn"
     },
     {
@@ -6356,8 +6356,8 @@
       "homeFpi": 3.278,
       "predictedMargin": 6.9,
       "predictionError": null,
-      "homeWinProbability": 0.758,
-      "awayWinProbability": 0.24,
+      "homeWinProbability": 0.756,
+      "awayWinProbability": 0.242,
       "predictionSource": "espn"
     },
     {
@@ -6376,9 +6376,9 @@
       "actualMargin": null,
       "awayFpi": -3.42,
       "homeFpi": 3.525,
-      "predictedMargin": 8,
+      "predictedMargin": 7.9,
       "predictionError": null,
-      "homeWinProbability": 0.78,
+      "homeWinProbability": 0.779,
       "awayWinProbability": 0.219,
       "predictionSource": "espn"
     },
@@ -6400,8 +6400,8 @@
       "homeFpi": -3.61,
       "predictedMargin": -3,
       "predictionError": null,
-      "homeWinProbability": 0.382,
-      "awayWinProbability": 0.615,
+      "homeWinProbability": 0.384,
+      "awayWinProbability": 0.613,
       "predictionSource": "espn"
     },
     {
@@ -6420,10 +6420,10 @@
       "actualMargin": null,
       "awayFpi": 5.48,
       "homeFpi": -3.203,
-      "predictedMargin": -7.8,
+      "predictedMargin": -7.7,
       "predictionError": null,
-      "homeWinProbability": 0.217,
-      "awayWinProbability": 0.781,
+      "homeWinProbability": 0.216,
+      "awayWinProbability": 0.782,
       "predictionSource": "espn"
     },
     {
@@ -6444,8 +6444,8 @@
       "homeFpi": 1.054,
       "predictedMargin": -2.8,
       "predictionError": null,
-      "homeWinProbability": 0.39,
-      "awayWinProbability": 0.607,
+      "homeWinProbability": 0.393,
+      "awayWinProbability": 0.604,
       "predictionSource": "espn"
     },
     {
@@ -6466,8 +6466,8 @@
       "homeFpi": 2.456,
       "predictedMargin": 8.4,
       "predictionError": null,
-      "homeWinProbability": 0.802,
-      "awayWinProbability": 0.197,
+      "homeWinProbability": 0.796,
+      "awayWinProbability": 0.202,
       "predictionSource": "espn"
     },
     {
@@ -6486,10 +6486,10 @@
       "actualMargin": null,
       "awayFpi": -5.634,
       "homeFpi": -8.387,
-      "predictedMargin": -1.5,
+      "predictedMargin": -1.6,
       "predictionError": null,
-      "homeWinProbability": 0.436,
-      "awayWinProbability": 0.56,
+      "homeWinProbability": 0.433,
+      "awayWinProbability": 0.564,
       "predictionSource": "espn"
     },
     {
@@ -6510,8 +6510,8 @@
       "homeFpi": -4.739,
       "predictedMargin": -0.7,
       "predictionError": null,
-      "homeWinProbability": 0.472,
-      "awayWinProbability": 0.524,
+      "homeWinProbability": 0.469,
+      "awayWinProbability": 0.527,
       "predictionSource": "espn"
     },
     {
@@ -6532,8 +6532,8 @@
       "homeFpi": 1.017,
       "predictedMargin": 4.9,
       "predictionError": null,
-      "homeWinProbability": 0.685,
-      "awayWinProbability": 0.313,
+      "homeWinProbability": 0.687,
+      "awayWinProbability": 0.31,
       "predictionSource": "espn"
     },
     {
@@ -6554,8 +6554,8 @@
       "homeFpi": -5.93,
       "predictedMargin": -4.4,
       "predictionError": null,
-      "homeWinProbability": 0.324,
-      "awayWinProbability": 0.673,
+      "homeWinProbability": 0.326,
+      "awayWinProbability": 0.671,
       "predictionSource": "espn"
     },
     {
@@ -6574,10 +6574,10 @@
       "actualMargin": null,
       "awayFpi": 5.384,
       "homeFpi": -9.446,
-      "predictedMargin": -12.3,
+      "predictedMargin": -12.6,
       "predictionError": null,
-      "homeWinProbability": 0.114,
-      "awayWinProbability": 0.885,
+      "homeWinProbability": 0.108,
+      "awayWinProbability": 0.891,
       "predictionSource": "espn"
     },
     {
@@ -6596,10 +6596,10 @@
       "actualMargin": null,
       "awayFpi": 2.089,
       "homeFpi": -4.373,
-      "predictedMargin": -5.2,
+      "predictedMargin": -5.1,
       "predictionError": null,
-      "homeWinProbability": 0.304,
-      "awayWinProbability": 0.694,
+      "homeWinProbability": 0.3,
+      "awayWinProbability": 0.697,
       "predictionSource": "espn"
     },
     {
@@ -6618,10 +6618,10 @@
       "actualMargin": null,
       "awayFpi": 4.997,
       "homeFpi": -0.826,
-      "predictedMargin": -4.4,
+      "predictedMargin": -4.5,
       "predictionError": null,
-      "homeWinProbability": 0.329,
-      "awayWinProbability": 0.669,
+      "homeWinProbability": 0.328,
+      "awayWinProbability": 0.67,
       "predictionSource": "espn"
     },
     {
@@ -6642,8 +6642,8 @@
       "homeFpi": -9.033,
       "predictedMargin": -0.3,
       "predictionError": null,
-      "homeWinProbability": 0.486,
-      "awayWinProbability": 0.51,
+      "homeWinProbability": 0.488,
+      "awayWinProbability": 0.508,
       "predictionSource": "espn"
     },
     {
@@ -6664,8 +6664,8 @@
       "homeFpi": 4.093,
       "predictedMargin": 2,
       "predictionError": null,
-      "homeWinProbability": 0.58,
-      "awayWinProbability": 0.417,
+      "homeWinProbability": 0.577,
+      "awayWinProbability": 0.42,
       "predictionSource": "espn"
     },
     {
@@ -6684,10 +6684,10 @@
       "actualMargin": null,
       "awayFpi": -8.379,
       "homeFpi": 8.55,
-      "predictedMargin": 18.3,
+      "predictedMargin": 17.5,
       "predictionError": null,
-      "homeWinProbability": 0.963,
-      "awayWinProbability": 0.036,
+      "homeWinProbability": 0.96,
+      "awayWinProbability": 0.039,
       "predictionSource": "espn"
     },
     {
@@ -6708,8 +6708,8 @@
       "homeFpi": 1.542,
       "predictedMargin": 0.8,
       "predictionError": null,
-      "homeWinProbability": 0.528,
-      "awayWinProbability": 0.469,
+      "homeWinProbability": 0.531,
+      "awayWinProbability": 0.465,
       "predictionSource": "espn"
     },
     {
@@ -6728,10 +6728,10 @@
       "actualMargin": null,
       "awayFpi": -4.373,
       "homeFpi": 5.384,
-      "predictedMargin": 10.7,
+      "predictedMargin": 11.2,
       "predictionError": null,
-      "homeWinProbability": 0.858,
-      "awayWinProbability": 0.141,
+      "homeWinProbability": 0.869,
+      "awayWinProbability": 0.13,
       "predictionSource": "espn"
     },
     {
@@ -6750,10 +6750,10 @@
       "actualMargin": null,
       "awayFpi": -4.739,
       "homeFpi": 3.525,
-      "predictedMargin": 9.2,
+      "predictedMargin": 9.3,
       "predictionError": null,
-      "homeWinProbability": 0.82,
-      "awayWinProbability": 0.179,
+      "homeWinProbability": 0.822,
+      "awayWinProbability": 0.177,
       "predictionSource": "espn"
     },
     {
@@ -6774,8 +6774,8 @@
       "homeFpi": 2.122,
       "predictedMargin": 6.5,
       "predictionError": null,
-      "homeWinProbability": 0.743,
-      "awayWinProbability": 0.255,
+      "homeWinProbability": 0.748,
+      "awayWinProbability": 0.25,
       "predictionSource": "espn"
     },
     {
@@ -6794,10 +6794,10 @@
       "actualMargin": null,
       "awayFpi": 3.278,
       "homeFpi": 1.542,
-      "predictedMargin": -0.2,
+      "predictedMargin": -0.1,
       "predictionError": null,
-      "homeWinProbability": 0.491,
-      "awayWinProbability": 0.505,
+      "homeWinProbability": 0.493,
+      "awayWinProbability": 0.503,
       "predictionSource": "espn"
     },
     {
@@ -6816,10 +6816,10 @@
       "actualMargin": null,
       "awayFpi": 2.456,
       "homeFpi": -2.523,
-      "predictedMargin": -6.5,
+      "predictedMargin": -6.4,
       "predictionError": null,
-      "homeWinProbability": 0.253,
-      "awayWinProbability": 0.745,
+      "homeWinProbability": 0.258,
+      "awayWinProbability": 0.74,
       "predictionSource": "espn"
     },
     {
@@ -6840,8 +6840,8 @@
       "homeFpi": 5.48,
       "predictedMargin": 15.5,
       "predictionError": null,
-      "homeWinProbability": 0.936,
-      "awayWinProbability": 0.064,
+      "homeWinProbability": 0.939,
+      "awayWinProbability": 0.061,
       "predictionSource": "espn"
     },
     {
@@ -6860,10 +6860,10 @@
       "actualMargin": null,
       "awayFpi": 4.997,
       "homeFpi": 4.322,
-      "predictedMargin": 1.3,
+      "predictedMargin": 1.2,
       "predictionError": null,
-      "homeWinProbability": 0.552,
-      "awayWinProbability": 0.445,
+      "homeWinProbability": 0.549,
+      "awayWinProbability": 0.447,
       "predictionSource": "espn"
     },
     {
@@ -6884,8 +6884,8 @@
       "homeFpi": 2.089,
       "predictedMargin": -0.5,
       "predictionError": null,
-      "homeWinProbability": 0.474,
-      "awayWinProbability": 0.522,
+      "homeWinProbability": 0.479,
+      "awayWinProbability": 0.517,
       "predictionSource": "espn"
     },
     {
@@ -6906,8 +6906,8 @@
       "homeFpi": -3.61,
       "predictedMargin": 7.7,
       "predictionError": null,
-      "homeWinProbability": 0.766,
-      "awayWinProbability": 0.232,
+      "homeWinProbability": 0.765,
+      "awayWinProbability": 0.233,
       "predictionSource": "espn"
     },
     {
@@ -6926,10 +6926,10 @@
       "actualMargin": null,
       "awayFpi": 1.054,
       "homeFpi": -5.634,
-      "predictedMargin": -4.9,
+      "predictedMargin": -4.8,
       "predictionError": null,
-      "homeWinProbability": 0.309,
-      "awayWinProbability": 0.689,
+      "homeWinProbability": 0.311,
+      "awayWinProbability": 0.687,
       "predictionSource": "espn"
     },
     {
@@ -6948,10 +6948,10 @@
       "actualMargin": null,
       "awayFpi": -8.379,
       "homeFpi": -2.862,
-      "predictedMargin": 6.9,
+      "predictedMargin": 6.2,
       "predictionError": null,
-      "homeWinProbability": 0.761,
-      "awayWinProbability": 0.237,
+      "homeWinProbability": 0.735,
+      "awayWinProbability": 0.263,
       "predictionSource": "espn"
     },
     {
@@ -6972,7 +6972,7 @@
       "homeFpi": -9.033,
       "predictedMargin": -17.6,
       "predictionError": null,
-      "homeWinProbability": 0.04,
+      "homeWinProbability": 0.039,
       "awayWinProbability": 0.96,
       "predictionSource": "espn"
     },
@@ -6992,10 +6992,10 @@
       "actualMargin": null,
       "awayFpi": 1.017,
       "homeFpi": -2.275,
-      "predictedMargin": -1.6,
+      "predictedMargin": -1.5,
       "predictionError": null,
-      "homeWinProbability": 0.437,
-      "awayWinProbability": 0.56,
+      "homeWinProbability": 0.435,
+      "awayWinProbability": 0.562,
       "predictionSource": "espn"
     },
     {
@@ -7014,10 +7014,10 @@
       "actualMargin": null,
       "awayFpi": -8.387,
       "homeFpi": -0.826,
-      "predictedMargin": 7.6,
+      "predictedMargin": 7.7,
       "predictionError": null,
-      "homeWinProbability": 0.777,
-      "awayWinProbability": 0.221,
+      "homeWinProbability": 0.781,
+      "awayWinProbability": 0.217,
       "predictionSource": "espn"
     },
     {
@@ -7038,8 +7038,8 @@
       "homeFpi": -3.42,
       "predictedMargin": -1.9,
       "predictionError": null,
-      "homeWinProbability": 0.423,
-      "awayWinProbability": 0.574,
+      "homeWinProbability": 0.425,
+      "awayWinProbability": 0.571,
       "predictionSource": "espn"
     },
     {
@@ -7058,10 +7058,10 @@
       "actualMargin": null,
       "awayFpi": -5.93,
       "homeFpi": 1.985,
-      "predictedMargin": 8.7,
+      "predictedMargin": 8.8,
       "predictionError": null,
-      "homeWinProbability": 0.812,
-      "awayWinProbability": 0.187,
+      "homeWinProbability": 0.813,
+      "awayWinProbability": 0.186,
       "predictionSource": "espn"
     }
   ]
