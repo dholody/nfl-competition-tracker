@@ -5558,5 +5558,332 @@
       }
     ],
     "weekKey": "2026-12-15"
+  },
+  {
+    "date": "2026-12-22",
+    "season": 2026,
+    "teams": [
+      {
+        "teamId": "22",
+        "team": "ARI",
+        "fpi": -10.803,
+        "rank": 32,
+        "offense": -7.421,
+        "defense": -3.164,
+        "specialTeams": -0.218,
+        "trend": -1
+      },
+      {
+        "teamId": "1",
+        "team": "ATL",
+        "fpi": -8.191,
+        "rank": 31,
+        "offense": -6.824,
+        "defense": -0.78,
+        "specialTeams": -0.588,
+        "trend": -2
+      },
+      {
+        "teamId": "33",
+        "team": "BAL",
+        "fpi": -3.496,
+        "rank": 21,
+        "offense": -2.827,
+        "defense": -0.297,
+        "specialTeams": -0.373,
+        "trend": 1
+      },
+      {
+        "teamId": "2",
+        "team": "BUF",
+        "fpi": 5.75,
+        "rank": 2,
+        "offense": 5.205,
+        "defense": -0.571,
+        "specialTeams": 1.116,
+        "trend": 2
+      },
+      {
+        "teamId": "29",
+        "team": "CAR",
+        "fpi": 0.226,
+        "rank": 16,
+        "offense": 1.603,
+        "defense": -1.466,
+        "specialTeams": 0.088,
+        "trend": 1
+      },
+      {
+        "teamId": "3",
+        "team": "CHI",
+        "fpi": 4.081,
+        "rank": 6,
+        "offense": 1.803,
+        "defense": 1.457,
+        "specialTeams": 0.821,
+        "trend": 1
+      },
+      {
+        "teamId": "4",
+        "team": "CIN",
+        "fpi": 2.564,
+        "rank": 9,
+        "offense": 4.091,
+        "defense": -1.666,
+        "specialTeams": 0.139,
+        "trend": -1
+      },
+      {
+        "teamId": "5",
+        "team": "CLE",
+        "fpi": -4.623,
+        "rank": 24,
+        "offense": -4.043,
+        "defense": -0.222,
+        "specialTeams": -0.358,
+        "trend": 1
+      },
+      {
+        "teamId": "6",
+        "team": "DAL",
+        "fpi": 1.033,
+        "rank": 14,
+        "offense": 4.825,
+        "defense": -3.916,
+        "specialTeams": 0.124,
+        "trend": 1
+      },
+      {
+        "teamId": "7",
+        "team": "DEN",
+        "fpi": 1.869,
+        "rank": 12,
+        "offense": 0.199,
+        "defense": 1.355,
+        "specialTeams": 0.315,
+        "trend": -2
+      },
+      {
+        "teamId": "8",
+        "team": "DET",
+        "fpi": 3.394,
+        "rank": 7,
+        "offense": 3.682,
+        "defense": -0.901,
+        "specialTeams": 0.612,
+        "trend": 2
+      },
+      {
+        "teamId": "9",
+        "team": "GB",
+        "fpi": 2.163,
+        "rank": 10,
+        "offense": 1.955,
+        "defense": 0.478,
+        "specialTeams": -0.271,
+        "trend": 3
+      },
+      {
+        "teamId": "34",
+        "team": "HOU",
+        "fpi": 1.22,
+        "rank": 13,
+        "offense": -0.071,
+        "defense": 1.282,
+        "specialTeams": 0.009,
+        "trend": -1
+      },
+      {
+        "teamId": "11",
+        "team": "IND",
+        "fpi": -3.003,
+        "rank": 20,
+        "offense": -2.917,
+        "defense": -0.569,
+        "specialTeams": 0.483,
+        "trend": -1
+      },
+      {
+        "teamId": "30",
+        "team": "JAX",
+        "fpi": 2.882,
+        "rank": 8,
+        "offense": -1.582,
+        "defense": 3.917,
+        "specialTeams": 0.547,
+        "trend": -5
+      },
+      {
+        "teamId": "12",
+        "team": "KC",
+        "fpi": 4.819,
+        "rank": 4,
+        "offense": 2.909,
+        "defense": 2.632,
+        "specialTeams": -0.722,
+        "trend": -2
+      },
+      {
+        "teamId": "13",
+        "team": "LV",
+        "fpi": -7.392,
+        "rank": 30,
+        "offense": -5.309,
+        "defense": -2.308,
+        "specialTeams": 0.225,
+        "trend": 0
+      },
+      {
+        "teamId": "24",
+        "team": "LAC",
+        "fpi": -3.538,
+        "rank": 22,
+        "offense": -3.601,
+        "defense": 0.004,
+        "specialTeams": 0.059,
+        "trend": -1
+      },
+      {
+        "teamId": "14",
+        "team": "LAR",
+        "fpi": 4.343,
+        "rank": 5,
+        "offense": 2.134,
+        "defense": 3.307,
+        "specialTeams": -1.098,
+        "trend": 1
+      },
+      {
+        "teamId": "15",
+        "team": "MIA",
+        "fpi": -7.287,
+        "rank": 29,
+        "offense": -4.005,
+        "defense": -1.748,
+        "specialTeams": -1.534,
+        "trend": 3
+      },
+      {
+        "teamId": "16",
+        "team": "MIN",
+        "fpi": 2.128,
+        "rank": 11,
+        "offense": -2.841,
+        "defense": 3.907,
+        "specialTeams": 1.062,
+        "trend": 0
+      },
+      {
+        "teamId": "17",
+        "team": "NE",
+        "fpi": -1.442,
+        "rank": 17,
+        "offense": -2.707,
+        "defense": 1.03,
+        "specialTeams": 0.235,
+        "trend": 6
+      },
+      {
+        "teamId": "18",
+        "team": "NO",
+        "fpi": -5.055,
+        "rank": 25,
+        "offense": -3.699,
+        "defense": -0.966,
+        "specialTeams": -0.389,
+        "trend": 1
+      },
+      {
+        "teamId": "19",
+        "team": "NYG",
+        "fpi": -1.814,
+        "rank": 18,
+        "offense": -1,
+        "defense": -1.074,
+        "specialTeams": 0.259,
+        "trend": 2
+      },
+      {
+        "teamId": "20",
+        "team": "NYJ",
+        "fpi": -3.729,
+        "rank": 23,
+        "offense": -2.589,
+        "defense": -1.8,
+        "specialTeams": 0.66,
+        "trend": 1
+      },
+      {
+        "teamId": "21",
+        "team": "PHI",
+        "fpi": -6.479,
+        "rank": 28,
+        "offense": -5.639,
+        "defense": -0.646,
+        "specialTeams": -0.193,
+        "trend": 0
+      },
+      {
+        "teamId": "23",
+        "team": "PIT",
+        "fpi": -5.084,
+        "rank": 26,
+        "offense": -6.15,
+        "defense": 0.805,
+        "specialTeams": 0.262,
+        "trend": -10
+      },
+      {
+        "teamId": "25",
+        "team": "SF",
+        "fpi": 8.665,
+        "rank": 1,
+        "offense": 7.485,
+        "defense": 1.384,
+        "specialTeams": -0.203,
+        "trend": 0
+      },
+      {
+        "teamId": "26",
+        "team": "SEA",
+        "fpi": 5.073,
+        "rank": 3,
+        "offense": 0.988,
+        "defense": 3.206,
+        "specialTeams": 0.879,
+        "trend": 2
+      },
+      {
+        "teamId": "27",
+        "team": "TB",
+        "fpi": 0.35,
+        "rank": 15,
+        "offense": -1.363,
+        "defense": 1.193,
+        "specialTeams": 0.521,
+        "trend": -1
+      },
+      {
+        "teamId": "10",
+        "team": "TEN",
+        "fpi": -5.614,
+        "rank": 27,
+        "offense": -2.144,
+        "defense": -2.797,
+        "specialTeams": -0.673,
+        "trend": 0
+      },
+      {
+        "teamId": "28",
+        "team": "WSH",
+        "fpi": -2.777,
+        "rank": 19,
+        "offense": -1.329,
+        "defense": -1.066,
+        "specialTeams": -0.381,
+        "trend": -1
+      }
+    ],
+    "weekKey": "2026-12-22"
   }
 ]
