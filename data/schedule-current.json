@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "season": 2026,
   "games": [
     {
@@ -6156,10 +6156,10 @@
       "actualMargin": null,
       "awayFpi": 0.35,
       "homeFpi": -8.191,
-      "predictedMargin": -7,
+      "predictedMargin": -6.9,
       "predictionError": null,
-      "homeWinProbability": 0.238,
-      "awayWinProbability": 0.76,
+      "homeWinProbability": 0.244,
+      "awayWinProbability": 0.754,
       "predictionSource": "espn"
     },
     {
@@ -6442,10 +6442,10 @@
       "actualMargin": null,
       "awayFpi": -5.055,
       "homeFpi": -8.191,
-      "predictedMargin": -1.9,
+      "predictedMargin": -1.7,
       "predictionError": null,
-      "homeWinProbability": 0.427,
-      "awayWinProbability": 0.57,
+      "homeWinProbability": 0.433,
+      "awayWinProbability": 0.563,
       "predictionSource": "espn"
     },
     {
@@ -6772,10 +6772,10 @@
       "actualMargin": null,
       "awayFpi": -3.538,
       "homeFpi": 1.869,
-      "predictedMargin": 6.4,
+      "predictedMargin": 6.3,
       "predictionError": null,
-      "homeWinProbability": 0.741,
-      "awayWinProbability": 0.257,
+      "homeWinProbability": 0.74,
+      "awayWinProbability": 0.258,
       "predictionSource": "espn"
     },
     {
@@ -6819,7 +6819,7 @@
       "predictedMargin": -7.5,
       "predictionError": null,
       "homeWinProbability": 0.227,
-      "awayWinProbability": 0.771,
+      "awayWinProbability": 0.772,
       "predictionSource": "espn"
     },
     {
@@ -6862,8 +6862,8 @@
       "homeFpi": 4.343,
       "predictedMargin": 1.3,
       "predictionError": null,
-      "homeWinProbability": 0.551,
-      "awayWinProbability": 0.445,
+      "homeWinProbability": 0.55,
+      "awayWinProbability": 0.446,
       "predictionSource": "espn"
     },
     {
@@ -6906,8 +6906,8 @@
       "homeFpi": -1.442,
       "predictedMargin": 6.3,
       "predictionError": null,
-      "homeWinProbability": 0.728,
-      "awayWinProbability": 0.27,
+      "homeWinProbability": 0.727,
+      "awayWinProbability": 0.271,
       "predictionSource": "espn"
     },
     {
@@ -6926,10 +6926,10 @@
       "actualMargin": null,
       "awayFpi": 0.35,
       "homeFpi": -5.055,
-      "predictedMargin": -3.9,
+      "predictedMargin": -3.8,
       "predictionError": null,
-      "homeWinProbability": 0.348,
-      "awayWinProbability": 0.649,
+      "homeWinProbability": 0.349,
+      "awayWinProbability": 0.648,
       "predictionSource": "espn"
     },
     {
@@ -6950,8 +6950,8 @@
       "homeFpi": -1.814,
       "predictedMargin": 5.8,
       "predictionError": null,
-      "homeWinProbability": 0.722,
-      "awayWinProbability": 0.276,
+      "homeWinProbability": 0.721,
+      "awayWinProbability": 0.277,
       "predictionSource": "espn"
     },
     {
@@ -6992,9 +6992,9 @@
       "actualMargin": null,
       "awayFpi": 1.033,
       "homeFpi": -2.777,
-      "predictedMargin": -2.3,
+      "predictedMargin": -2.2,
       "predictionError": null,
-      "homeWinProbability": 0.41,
+      "homeWinProbability": 0.411,
       "awayWinProbability": 0.586,
       "predictionSource": "espn"
     },
@@ -7014,10 +7014,10 @@
       "actualMargin": null,
       "awayFpi": -8.191,
       "homeFpi": 0.226,
-      "predictedMargin": 8.5,
+      "predictedMargin": 8.4,
       "predictionError": null,
-      "homeWinProbability": 0.802,
-      "awayWinProbability": 0.196,
+      "homeWinProbability": 0.8,
+      "awayWinProbability": 0.198,
       "predictionSource": "espn"
     },
     {
