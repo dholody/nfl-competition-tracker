@@ -679,37 +679,37 @@
     "owners": [
       {
         "owner": "Guy",
-        "expectedPoints": 158.09,
+        "expectedPoints": 158.02,
         "finishOdds": {
-          "1": 0.917,
-          "2": 0.083,
+          "1": 0.913,
+          "2": 0.087,
           "3": 0,
           "4": 0
         }
       },
       {
         "owner": "Gin",
-        "expectedPoints": 120.62,
+        "expectedPoints": 120.75,
         "finishOdds": {
-          "1": 0.088,
+          "1": 0.093,
           "2": 0.843,
-          "3": 0.069,
+          "3": 0.063,
           "4": 0
         }
       },
       {
         "owner": "Man",
-        "expectedPoints": 91.75,
+        "expectedPoints": 91.69,
         "finishOdds": {
-          "1": 0,
-          "2": 0.075,
-          "3": 0.925,
+          "1": 0.001,
+          "2": 0.07,
+          "3": 0.93,
           "4": 0
         }
       },
       {
         "owner": "Unpicked",
-        "expectedPoints": 5.53,
+        "expectedPoints": 5.54,
         "finishOdds": {
           "1": 0,
           "2": 0,
