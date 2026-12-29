@@ -131803,10 +131803,10 @@
         "actualMargin": null,
         "awayFpi": -2.747,
         "homeFpi": 0.931,
-        "predictedMargin": 5.3,
+        "predictedMargin": 4.8,
         "predictionError": null,
-        "homeWinProbability": 0.704,
-        "awayWinProbability": 0.293,
+        "homeWinProbability": 0.686,
+        "awayWinProbability": 0.312,
         "predictionSource": "espn"
       },
       {
