@@ -216,11 +216,11 @@
       "teamId": "17",
       "team": "NE",
       "fpi": -2.694,
-      "rank": 19,
+      "rank": 20,
       "offense": -3.319,
       "defense": 0.509,
       "specialTeams": 0.115,
-      "trend": -2
+      "trend": -3
     },
     {
       "teamId": "18",
@@ -235,22 +235,22 @@
     {
       "teamId": "19",
       "team": "NYG",
-      "fpi": -2.747,
-      "rank": 20,
-      "offense": -2.063,
+      "fpi": -2.231,
+      "rank": 17,
+      "offense": -1.548,
       "defense": -0.978,
       "specialTeams": 0.294,
-      "trend": -2
+      "trend": 1
     },
     {
       "teamId": "20",
       "team": "NYJ",
       "fpi": -2.414,
-      "rank": 18,
+      "rank": 19,
       "offense": -1.82,
       "defense": -1.37,
       "specialTeams": 0.775,
-      "trend": 5
+      "trend": 4
     },
     {
       "teamId": "21",
@@ -316,11 +316,11 @@
       "teamId": "28",
       "team": "WSH",
       "fpi": -2.247,
-      "rank": 17,
+      "rank": 18,
       "offense": -0.738,
       "defense": -1.186,
       "specialTeams": -0.324,
-      "trend": 2
+      "trend": 1
     }
   ]
 }
